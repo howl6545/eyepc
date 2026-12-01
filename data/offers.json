@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-30T16:50:13.264Z",
+  "generatedAt": "2026-12-01T23:46:29.991Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 23,
+    "total": 26,
     "byCategory": {
-      "laptop": 17,
+      "laptop": 20,
       "desktop": 6
     },
     "byStore": {
-      "euronics": 23
+      "euronics": 26
     },
-    "discounted": 0,
-    "averageDiscount": 0,
+    "discounted": 1,
+    "averageDiscount": 6,
     "lowestEverCount": 18
   },
   "sources": [
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3917 in sitemap, 224 candidati, 60 scaricati (50 fissi disponibili)"
+        "3939 in sitemap, 224 candidati, 60 scaricati (50 fissi disponibili)"
       ]
     },
     {
@@ -58,7 +58,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1769,
+      "price": 1661,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -110,7 +110,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-11-30T16:50:13.264Z",
+      "seenAt": "2026-12-01T23:46:29.991Z",
       "firstSeenAt": "2026-11-28T14:07:55.001Z",
       "priceHistory": [
         {
@@ -124,17 +124,32 @@
         {
           "d": "2026-11-30",
           "p": 1769
+        },
+        {
+          "d": "2026-12-01",
+          "p": 1661
         }
       ],
-      "lowestEver": 1769,
+      "lowestEver": 1661,
       "highestEver": 1769,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
-      "discountPct": 0,
-      "discountSource": "nessuno",
+      "daysTracked": 4,
+      "priceChange": {
+        "from": 1769,
+        "to": 1661,
+        "deltaPct": -6,
+        "since": "2026-11-30T16:50:13.264Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 1769,
+        "discountPct": 6
+      },
+      "discountPct": 6,
+      "listPrice": 1769,
+      "discountSource": "storico",
       "hardwareScore": 63,
-      "valueScore": 34,
+      "valueScore": 42,
       "badges": [
         "minimo storico"
       ],
@@ -245,7 +260,115 @@
         "16\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
+    },
+    {
+      "id": "dd09d600fca236ca",
+      "modelKey": "dc617054e9bb2040",
+      "category": "laptop",
+      "title": "Notebook OMNIBOOK 5 X360 14-FP0008NL Intel Core i3-Glacier Silver",
+      "brand": "HP",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw524878c1/hi-res/262007100.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/hp---notebook-omnibook-5-x360-14-fp0008nl-intel-core-i3-glacier-silver/262007100.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 599,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core i3",
+          "model": null,
+          "tier": "i3",
+          "boostClock": 4.5,
+          "label": "Core i3"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "UHD Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "touch": true
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-01T23:46:29.991Z",
+      "firstSeenAt": "2026-11-26T15:06:44.630Z",
+      "priceHistory": [
+        {
+          "d": "2026-11-26",
+          "p": 599.99
+        },
+        {
+          "d": "2026-11-27",
+          "p": 599.99
+        },
+        {
+          "d": "2026-11-28",
+          "p": 599.99
+        },
+        {
+          "d": "2026-11-29",
+          "p": 599.99
+        },
+        {
+          "d": "2026-11-30",
+          "p": 599.99
+        },
+        {
+          "d": "2026-12-01",
+          "p": 599
+        }
+      ],
+      "lowestEver": 599,
+      "highestEver": 599.99,
+      "isLowestEver": true,
+      "isNew": false,
+      "daysTracked": 6,
+      "priceChange": {
+        "from": 599.99,
+        "to": 599,
+        "deltaPct": 0,
+        "since": "2026-11-30T16:50:13.264Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 35,
+      "valueScore": 24,
+      "badges": [
+        "minimo storico"
+      ],
+      "highlights": [
+        "Core i3",
+        "UHD Graphics",
+        "8 GB",
+        "512 GB SSD",
+        "14\""
+      ]
     },
     {
       "id": "cd5145659365b956",
@@ -346,105 +469,9 @@
         "8 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
-      ]
-    },
-    {
-      "id": "dd09d600fca236ca",
-      "modelKey": "dc617054e9bb2040",
-      "category": "laptop",
-      "title": "Notebook OMNIBOOK 5 X360 14-FP0008NL Intel Core i3-Glacier Silver",
-      "brand": "HP",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw524878c1/hi-res/262007100.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/hp---notebook-omnibook-5-x360-14-fp0008nl-intel-core-i3-glacier-silver/262007100.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 599.99,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core i3",
-          "model": null,
-          "tier": "i3",
-          "boostClock": 4.5,
-          "label": "Core i3"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "UHD Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.4"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-11-30T16:50:13.264Z",
-      "firstSeenAt": "2026-11-26T15:06:44.630Z",
-      "priceHistory": [
-        {
-          "d": "2026-11-26",
-          "p": 599.99
-        },
-        {
-          "d": "2026-11-27",
-          "p": 599.99
-        },
-        {
-          "d": "2026-11-28",
-          "p": 599.99
-        },
-        {
-          "d": "2026-11-29",
-          "p": 599.99
-        },
-        {
-          "d": "2026-11-30",
-          "p": 599.99
-        }
       ],
-      "lowestEver": 599.99,
-      "highestEver": 599.99,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 5,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 35,
-      "valueScore": 24,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Core i3",
-        "UHD Graphics",
-        "8 GB",
-        "512 GB SSD",
-        "14\""
-      ]
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "926be50b469a48f8",
@@ -536,7 +563,7 @@
         "14\""
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "49d9d30961650de5",
@@ -550,7 +577,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 799.99,
+      "price": 799,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -596,7 +623,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-11-30T16:50:13.264Z",
+      "seenAt": "2026-12-01T23:46:29.991Z",
       "firstSeenAt": "2026-11-26T15:06:44.630Z",
       "priceHistory": [
         {
@@ -618,17 +645,27 @@
         {
           "d": "2026-11-30",
           "p": 799.99
+        },
+        {
+          "d": "2026-12-01",
+          "p": 799
         }
       ],
-      "lowestEver": 799.99,
+      "lowestEver": 799,
       "highestEver": 799.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
+      "priceChange": {
+        "from": 799.99,
+        "to": 799,
+        "deltaPct": 0,
+        "since": "2026-11-30T16:50:13.264Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
-      "valueScore": 32,
+      "valueScore": 33,
       "badges": [
         "minimo storico"
       ],
@@ -743,7 +780,9 @@
         "16 GB",
         "512 GB SSD",
         "16\" Full HD+"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "a1c957599d55cebf",
@@ -840,7 +879,7 @@
         "15,3\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "d1d6a57769034db8",
@@ -943,7 +982,9 @@
         "16 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "9fa71710055669cf",
@@ -1041,7 +1082,9 @@
         "16 GB",
         "1000 GB SSD",
         "16\""
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "a2594c1ad5b27878",
@@ -1129,97 +1172,9 @@
         "16 GB",
         "512 GB SSD",
         "14\" Full HD+"
-      ]
-    },
-    {
-      "id": "519d7b423ec7dbe5",
-      "modelKey": "75624eee9bb47207",
-      "category": "laptop",
-      "title": "Notebook LOQ 83JG00B6IX 15,6\" AMD Ryzen7-Luna Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw1174cfb0/hi-res/252014098.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-gaming/lenovo---notebook-loq-83jg00b6ix-15-6-amd-ryzen7-luna-grey/252014098.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1299,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 7",
-          "model": null,
-          "tier": "ryzen 7",
-          "boostClock": 5.1,
-          "label": "Ryzen 7"
-        },
-        "gpu": {
-          "brand": "NVIDIA",
-          "series": "GeForce RTX",
-          "model": "GeForce RTX 5050",
-          "type": "dedicata",
-          "generation": "RTX 5000"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 15.6,
-          "width": 1920,
-          "height": 1080,
-          "resolution": "1920x1080",
-          "resolutionLabel": "Full HD"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.3"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-11-27T14:58:40.540Z",
-      "firstSeenAt": "2026-11-26T15:06:44.630Z",
-      "priceHistory": [
-        {
-          "d": "2026-11-26",
-          "p": 1299
-        },
-        {
-          "d": "2026-11-27",
-          "p": 1299
-        }
-      ],
-      "lowestEver": 1299,
-      "highestEver": 1299,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 62,
-      "valueScore": 69,
-      "badges": [],
-      "highlights": [
-        "Ryzen 7",
-        "GeForce RTX 5050",
-        "16 GB",
-        "512 GB SSD",
-        "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 3
+      "staleDays": 1
     },
     {
       "id": "1e62a3509f5f6b00",
@@ -1288,22 +1243,22 @@
       "lowestEver": 1379,
       "highestEver": 1379,
       "isLowestEver": false,
-      "isNew": true,
+      "isNew": false,
       "daysTracked": 1,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 52,
       "valueScore": 19,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core Ultra 5",
         "Intel Graphics",
         "16 GB",
         "512 GB SSD",
         "14\" Full HD+"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "7108e1f54f6e5032",
@@ -1374,22 +1329,22 @@
       "lowestEver": 1449,
       "highestEver": 1449,
       "isLowestEver": false,
-      "isNew": true,
+      "isNew": false,
       "daysTracked": 1,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
       "valueScore": 47,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Ryzen 7",
         "GeForce RTX 4050",
         "16 GB",
         "512 GB SSD",
         "15,6\" Full HD"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "766187d2466bc50c",
@@ -1489,7 +1444,7 @@
         "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "e37cddd7b2e0a8db",
@@ -1585,7 +1540,9 @@
         "16 GB",
         "512 GB SSD",
         "16\""
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "20308dfa488e692a",
@@ -1644,7 +1601,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-11-30T16:50:13.264Z",
+      "seenAt": "2026-12-01T23:46:29.991Z",
       "firstSeenAt": "2026-11-25T15:32:14.318Z",
       "priceHistory": [
         {
@@ -1670,13 +1627,17 @@
         {
           "d": "2026-11-30",
           "p": 824
+        },
+        {
+          "d": "2026-12-01",
+          "p": 824
         }
       ],
       "lowestEver": 824,
       "highestEver": 849,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 6,
+      "daysTracked": 7,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 47,
@@ -1781,7 +1742,238 @@
         "All-in-One"
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
+    },
+    {
+      "id": "92f334e01682d936",
+      "modelKey": "3561e1f10e29d9bc",
+      "category": "laptop",
+      "title": "Zenbook 14 UX3480KA-U1005W 14\" AMD Ryzen AI 7 345-Arctic Blue",
+      "brand": "ASUS",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw93f2414a/hi-res/262009076.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/asus---zenbook-14-ux3480ka-u1005w-14-amd-ryzen-ai-7-345-arctic-blue/262009076.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 999,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen AI 7",
+          "model": "345",
+          "tier": "ryzen 7",
+          "threads": 12,
+          "boostClock": 4.6,
+          "label": "Ryzen AI 7-345"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "panel": "OLED"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-01T23:46:29.991Z",
+      "firstSeenAt": "2026-12-01T23:46:29.991Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-01",
+          "p": 999
+        }
+      ],
+      "lowestEver": 999,
+      "highestEver": 999,
+      "isLowestEver": false,
+      "isNew": true,
+      "daysTracked": 1,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 57,
+      "valueScore": 82,
+      "badges": [
+        "novita"
+      ],
+      "highlights": [
+        "Ryzen AI 7-345",
+        "16 GB",
+        "512 GB SSD",
+        "14\""
+      ]
+    },
+    {
+      "id": "8e66ddbbfbced592",
+      "modelKey": "6ce5b4f924778917",
+      "category": "laptop",
+      "title": "Notebook Zenbook 14 UX3480AA-U1006W 16GB/512GB-Arctic Blue",
+      "brand": "ASUS",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw3bc1d7e7/hi-res/262007095.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/asus---notebook-zenbook-14-ux3480aa-u1006w--16gb-512gb-arctic-blue/262007095.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1199,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 7",
+          "model": null,
+          "tier": "Ultra 7",
+          "threads": 8,
+          "boostClock": 4.7,
+          "label": "Core Ultra 7"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "panel": "OLED"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-01T23:46:29.991Z",
+      "firstSeenAt": "2026-12-01T23:46:29.991Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-01",
+          "p": 1199
+        }
+      ],
+      "lowestEver": 1199,
+      "highestEver": 1199,
+      "isLowestEver": false,
+      "isNew": true,
+      "daysTracked": 1,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 57,
+      "valueScore": 57,
+      "badges": [
+        "novita"
+      ],
+      "highlights": [
+        "Core Ultra 7",
+        "16 GB",
+        "512 GB SSD",
+        "14\""
+      ]
+    },
+    {
+      "id": "0a2817615bcd4c12",
+      "modelKey": "2f3facb93b4ec68b",
+      "category": "laptop",
+      "title": "Notebook V3607UH-TK008W AMD RYZEN 7 16\"-Black",
+      "brand": "ASUS",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwb4f05107/hi-res/262009075.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-gaming/asus---notebook-v3607uh-tk008w-amd-ryzen-7-16-black/262009075.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1199,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 7",
+          "model": null,
+          "tier": "ryzen 7",
+          "label": "Ryzen 7"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 16,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.3"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-01T23:46:29.991Z",
+      "firstSeenAt": "2026-12-01T23:46:29.991Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-01",
+          "p": 1199
+        }
+      ],
+      "lowestEver": 1199,
+      "highestEver": 1199,
+      "isLowestEver": false,
+      "isNew": true,
+      "daysTracked": 1,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 56,
+      "valueScore": 53,
+      "badges": [
+        "novita"
+      ],
+      "highlights": [
+        "Ryzen 7",
+        "16 GB",
+        "512 GB SSD",
+        "16\" Full HD+"
+      ]
     },
     {
       "id": "bc3c735ed26df90b",
@@ -1839,7 +2031,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-11-30T16:50:13.264Z",
+      "seenAt": "2026-12-01T23:46:29.991Z",
       "firstSeenAt": "2026-11-25T15:32:14.318Z",
       "priceHistory": [
         {
@@ -1865,13 +2057,17 @@
         {
           "d": "2026-11-30",
           "p": 1699
+        },
+        {
+          "d": "2026-12-01",
+          "p": 1699
         }
       ],
       "lowestEver": 1699,
       "highestEver": 1699,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 6,
+      "daysTracked": 7,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
@@ -1938,7 +2134,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-11-30T16:50:13.264Z",
+      "seenAt": "2026-12-01T23:46:29.991Z",
       "firstSeenAt": "2026-11-25T15:32:14.318Z",
       "priceHistory": [
         {
@@ -1964,13 +2160,17 @@
         {
           "d": "2026-11-30",
           "p": 1799
+        },
+        {
+          "d": "2026-12-01",
+          "p": 1799
         }
       ],
       "lowestEver": 1799,
       "highestEver": 1799,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 6,
+      "daysTracked": 7,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 76,
@@ -1984,6 +2184,84 @@
         "16 GB",
         "1000 GB SSD",
         "Tower"
+      ]
+    },
+    {
+      "id": "1dc0eb7704bfb778",
+      "modelKey": "7e6c67cf1b28075c",
+      "category": "laptop",
+      "title": "Notebook CROSSHAIR 16 HX E14WFK-061IT-Nero",
+      "brand": "MSI",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw5c2be858/hi-res/262005047.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-gaming/msi---notebook-crosshair-16-hx-e14wfk-061it-nero/262005047.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1899,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core i7",
+          "model": null,
+          "tier": "i7",
+          "boostClock": 5.2,
+          "label": "Core i7"
+        },
+        "ram": {
+          "size": 32
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 1000
+          }
+        ],
+        "display": {
+          "sizeInch": 16,
+          "width": 2560,
+          "height": 1440,
+          "resolution": "2560x1440",
+          "resolutionLabel": "QHD"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-01T23:46:29.991Z",
+      "firstSeenAt": "2026-12-01T23:46:29.991Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-01",
+          "p": 1899
+        }
+      ],
+      "lowestEver": 1899,
+      "highestEver": 1899,
+      "isLowestEver": false,
+      "isNew": true,
+      "daysTracked": 1,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 62,
+      "valueScore": 23,
+      "badges": [
+        "novita"
+      ],
+      "highlights": [
+        "Core i7",
+        "32 GB",
+        "1000 GB SSD",
+        "16\" QHD"
       ]
     },
     {
@@ -2074,7 +2352,9 @@
         "16 GB",
         "1000 GB SSD",
         "15,3\""
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "dd355f64aaf8de93",
@@ -2119,7 +2399,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-11-30T16:50:13.264Z",
+      "seenAt": "2026-12-01T23:46:29.991Z",
       "firstSeenAt": "2026-11-25T15:32:14.318Z",
       "priceHistory": [
         {
@@ -2145,13 +2425,17 @@
         {
           "d": "2026-11-30",
           "p": 679
+        },
+        {
+          "d": "2026-12-01",
+          "p": 679
         }
       ],
       "lowestEver": 679,
       "highestEver": 679,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 6,
+      "daysTracked": 7,
       "discountPct": 0,
       "discountSource": "nessuno",
       "variants": [
@@ -2267,7 +2551,9 @@
         "GeForce RTX 5060",
         "16 GB",
         "512 GB SSD"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     }
   ]
 }
