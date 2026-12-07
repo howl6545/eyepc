@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T14:20:28.912Z",
+  "generatedAt": "2026-12-07T16:54:35.579Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 30,
+    "total": 31,
     "byCategory": {
-      "laptop": 23,
+      "laptop": 24,
       "desktop": 7
     },
     "byStore": {
-      "euronics": 30
+      "euronics": 31
     },
     "discounted": 2,
     "averageDiscount": 7,
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3492 in sitemap, 224 candidati, 60 scaricati (47 fissi disponibili)"
+        "3614 in sitemap, 228 candidati, 60 scaricati (49 fissi disponibili)"
       ]
     },
     {
@@ -132,7 +132,9 @@
         "16 GB",
         "512 GB SSD",
         "16\""
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "49d9d30961650de5",
@@ -192,7 +194,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -206,13 +208,17 @@
         {
           "d": "2026-12-06",
           "p": 912
+        },
+        {
+          "d": "2026-12-07",
+          "p": 912
         }
       ],
       "lowestEver": 912,
       "highestEver": 950,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "verifiedDiscount": {
         "referencePrice": 950,
         "discountPct": 4
@@ -239,7 +245,7 @@
       "category": "laptop",
       "title": "Laptop 17Z90S-G Windows 11 Home 32GB-Nero",
       "brand": "LG",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw09c6f7f9/hi-res/262014499.jpg?sw=1000&q=90&strip=false",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw89effdc8/hi-res/262014499.jpg?sw=1000&q=90&strip=false",
       "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lg---laptop-17z90s-g-windows-11-home-32gb-nero/262014499.html",
       "store": {
         "id": "euronics",
@@ -297,7 +303,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -311,13 +317,17 @@
         {
           "d": "2026-12-06",
           "p": 1499
+        },
+        {
+          "d": "2026-12-07",
+          "p": 1499
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1499,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 63,
@@ -391,26 +401,28 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
           "d": "2026-12-06",
+          "p": 449.99
+        },
+        {
+          "d": "2026-12-07",
           "p": 449.99
         }
       ],
       "lowestEver": 449.99,
       "highestEver": 449.99,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
       "valueScore": 66,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core i3",
         "UHD Graphics",
@@ -476,7 +488,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -490,13 +502,17 @@
         {
           "d": "2026-12-06",
           "p": 615
+        },
+        {
+          "d": "2026-12-07",
+          "p": 615
         }
       ],
       "lowestEver": 599,
       "highestEver": 615,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
@@ -569,7 +585,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -583,13 +599,17 @@
         {
           "d": "2026-12-06",
           "p": 810
+        },
+        {
+          "d": "2026-12-07",
+          "p": 810
         }
       ],
       "lowestEver": 810,
       "highestEver": 810,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
@@ -688,7 +708,7 @@
         "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
     },
     {
       "id": "dd09d600fca236ca",
@@ -744,7 +764,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -758,13 +778,17 @@
         {
           "d": "2026-12-06",
           "p": 899
+        },
+        {
+          "d": "2026-12-07",
+          "p": 899
         }
       ],
       "lowestEver": 899,
       "highestEver": 899,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -839,7 +863,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -853,13 +877,17 @@
         {
           "d": "2026-12-06",
           "p": 899.99
+        },
+        {
+          "d": "2026-12-07",
+          "p": 899.99
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 899.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -874,6 +902,95 @@
         "16 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
+      ]
+    },
+    {
+      "id": "74ff1c10ef86671b",
+      "modelKey": "f1b04792b715e312",
+      "category": "laptop",
+      "title": "Notebook YG7 2IN1 14ILL10 16GB+512GB-silver",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwa098f9ea/hi-res/262001866.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/lenovo---notebook-yg7-2in1-14ill10-16gb512gb-silver/262001866.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 924,
+      "currency": "EUR",
+      "availability": "esaurito",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 5",
+          "model": null,
+          "tier": "Ultra 5",
+          "boostClock": 4.5,
+          "label": "Core Ultra 5"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "Intel Arc Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+",
+          "panel": "OLED",
+          "touch": true
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-07T16:54:35.579Z",
+      "firstSeenAt": "2026-12-07T16:54:35.579Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-07",
+          "p": 924
+        }
+      ],
+      "lowestEver": 924,
+      "highestEver": 924,
+      "isLowestEver": false,
+      "isNew": true,
+      "daysTracked": 1,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 52,
+      "valueScore": 74,
+      "badges": [
+        "novita",
+        "esaurito"
+      ],
+      "highlights": [
+        "Core Ultra 5",
+        "Intel Arc Graphics",
+        "16 GB",
+        "512 GB SSD",
+        "14\" Full HD+"
       ]
     },
     {
@@ -930,26 +1047,29 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
           "d": "2026-12-06",
+          "p": 999.99
+        },
+        {
+          "d": "2026-12-07",
           "p": 999.99
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 999.99,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
       "valueScore": 100,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Ryzen AI 7",
@@ -1048,7 +1168,7 @@
         "15,3\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "84f703c6b5bd3a0f",
@@ -1133,7 +1253,7 @@
         "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
     },
     {
       "id": "e2136be83345ae25",
@@ -1225,7 +1345,7 @@
         "All-in-One"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "d8f112f81b9b6cb5",
@@ -1316,7 +1436,7 @@
         "16\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "a2594c1ad5b27878",
@@ -1406,7 +1526,7 @@
         "14\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "d72c2cbf498c0cd7",
@@ -1501,7 +1621,7 @@
         "14\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "9cf94e1ef1b84b30",
@@ -1589,7 +1709,7 @@
         "14\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "7108e1f54f6e5032",
@@ -1649,11 +1769,15 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-04T05:53:07.602Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
           "d": "2026-12-04",
+          "p": 1449
+        },
+        {
+          "d": "2026-12-07",
           "p": 1449
         }
       ],
@@ -1661,7 +1785,7 @@
       "highestEver": 1449,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 1,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -1673,9 +1797,7 @@
         "16 GB",
         "512 GB SSD",
         "15,6\" Full HD"
-      ],
-      "isStale": true,
-      "staleDays": 2
+      ]
     },
     {
       "id": "198c8c0d791bb270",
@@ -1763,7 +1885,7 @@
         "14\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "46d762c20b8baf79",
@@ -1851,7 +1973,7 @@
         "14\""
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "ea519a7acc2c8930",
@@ -1938,7 +2060,7 @@
         "16\" WQXGA"
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
     },
     {
       "id": "9999656e2b24352b",
@@ -2030,7 +2152,7 @@
         "16\" WQXGA"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "6ae82bf4e6f3e881",
@@ -2118,7 +2240,7 @@
         "16\" WQXGA"
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
     },
     {
       "id": "20308dfa488e692a",
@@ -2177,26 +2299,28 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
           "d": "2026-12-06",
+          "p": 824
+        },
+        {
+          "d": "2026-12-07",
           "p": 824
         }
       ],
       "lowestEver": 824,
       "highestEver": 824,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 47,
       "valueScore": 69,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Ryzen 5",
         "NVIDIA RTX A105",
@@ -2252,7 +2376,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -2266,13 +2390,17 @@
         {
           "d": "2026-12-06",
           "p": 1599.99
+        },
+        {
+          "d": "2026-12-07",
+          "p": 1599.99
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 1599.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -2338,26 +2466,29 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
           "d": "2026-12-06",
+          "p": 1699
+        },
+        {
+          "d": "2026-12-07",
           "p": 1699
         }
       ],
       "lowestEver": 1699,
       "highestEver": 1699,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 76,
       "valueScore": 100,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Core Ultra 7",
@@ -2423,7 +2554,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -2437,13 +2568,17 @@
         {
           "d": "2026-12-06",
           "p": 1949
+        },
+        {
+          "d": "2026-12-07",
+          "p": 1949
         }
       ],
       "lowestEver": 1949,
       "highestEver": 1949,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
@@ -2503,7 +2638,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-06T14:20:28.912Z",
+      "seenAt": "2026-12-07T16:54:35.579Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -2517,13 +2652,17 @@
         {
           "d": "2026-12-06",
           "p": 779
+        },
+        {
+          "d": "2026-12-07",
+          "p": 779
         }
       ],
       "lowestEver": 779,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "variants": [
@@ -2610,7 +2749,7 @@
         "500 GB SSD"
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
     },
     {
       "id": "5214b6e8a16c2453",
@@ -2681,7 +2820,7 @@
         "1000 GB SSD"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     }
   ]
 }
