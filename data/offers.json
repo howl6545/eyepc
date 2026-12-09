@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-08T16:36:53.347Z",
+  "generatedAt": "2026-12-09T18:53:36.162Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 26,
+    "total": 17,
     "byCategory": {
-      "laptop": 20,
-      "desktop": 6
+      "laptop": 13,
+      "desktop": 4
     },
     "byStore": {
-      "euronics": 26
+      "euronics": 17
     },
     "discounted": 2,
     "averageDiscount": 6,
-    "lowestEverCount": 11
+    "lowestEverCount": 10
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3724 in sitemap, 224 candidati, 60 scaricati (49 fissi disponibili)"
+        "3720 in sitemap, 222 candidati, 60 scaricati (49 fissi disponibili)"
       ]
     },
     {
@@ -134,7 +134,7 @@
         "16\""
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
     },
     {
       "id": "20308dfa488e692a",
@@ -193,7 +193,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
@@ -207,19 +207,17 @@
         {
           "d": "2026-12-08",
           "p": 800
+        },
+        {
+          "d": "2026-12-09",
+          "p": 800
         }
       ],
       "lowestEver": 800,
       "highestEver": 824,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
-      "priceChange": {
-        "from": 824,
-        "to": 800,
-        "deltaPct": -3,
-        "since": "2026-12-07T16:54:35.579Z"
-      },
+      "daysTracked": 4,
       "verifiedDiscount": {
         "referencePrice": 824,
         "discountPct": 3
@@ -228,7 +226,7 @@
       "listPrice": 824,
       "discountSource": "storico",
       "hardwareScore": 47,
-      "valueScore": 76,
+      "valueScore": 11,
       "badges": [
         "minimo storico"
       ],
@@ -304,7 +302,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -326,13 +324,17 @@
         {
           "d": "2026-12-08",
           "p": 1499
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1499
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1499,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 63,
@@ -406,7 +408,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
@@ -420,13 +422,17 @@
         {
           "d": "2026-12-08",
           "p": 449.99
+        },
+        {
+          "d": "2026-12-09",
+          "p": 449.99
         }
       ],
       "lowestEver": 449.99,
       "highestEver": 449.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -499,7 +505,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -521,13 +527,17 @@
         {
           "d": "2026-12-08",
           "p": 615
+        },
+        {
+          "d": "2026-12-09",
+          "p": 615
         }
       ],
       "lowestEver": 599,
       "highestEver": 615,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
@@ -597,7 +607,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -619,13 +629,17 @@
         {
           "d": "2026-12-08",
           "p": 899
+        },
+        {
+          "d": "2026-12-09",
+          "p": 899
         }
       ],
       "lowestEver": 899,
       "highestEver": 899,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -700,7 +714,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -722,13 +736,17 @@
         {
           "d": "2026-12-08",
           "p": 899.99
+        },
+        {
+          "d": "2026-12-09",
+          "p": 899.99
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 899.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -743,98 +761,6 @@
         "16 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
-      ]
-    },
-    {
-      "id": "74ff1c10ef86671b",
-      "modelKey": "f1b04792b715e312",
-      "category": "laptop",
-      "title": "Notebook YG7 2IN1 14ILL10 16GB+512GB-silver",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwa098f9ea/hi-res/262001866.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/lenovo---notebook-yg7-2in1-14ill10-16gb512gb-silver/262001866.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 924,
-      "currency": "EUR",
-      "availability": "esaurito",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 5",
-          "model": null,
-          "tier": "Ultra 5",
-          "boostClock": 4.5,
-          "label": "Core Ultra 5"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Arc Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "panel": "OLED",
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "5.4"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
-      "firstSeenAt": "2026-12-07T16:54:35.579Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-07",
-          "p": 924
-        },
-        {
-          "d": "2026-12-08",
-          "p": 924
-        }
-      ],
-      "lowestEver": 924,
-      "highestEver": 924,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 52,
-      "valueScore": 74,
-      "badges": [
-        "esaurito"
-      ],
-      "highlights": [
-        "Core Ultra 5",
-        "Intel Arc Graphics",
-        "16 GB",
-        "512 GB SSD",
-        "14\" Full HD+"
       ]
     },
     {
@@ -891,7 +817,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
@@ -905,13 +831,17 @@
         {
           "d": "2026-12-08",
           "p": 999.99
+        },
+        {
+          "d": "2026-12-09",
+          "p": 999.99
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 999.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -926,6 +856,108 @@
         "16 GB",
         "1000 GB SSD",
         "16\""
+      ]
+    },
+    {
+      "id": "74ff1c10ef86671b",
+      "modelKey": "f1b04792b715e312",
+      "category": "laptop",
+      "title": "Notebook YG7 2IN1 14ILL10 16GB+512GB-silver",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwa098f9ea/hi-res/262001866.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/lenovo---notebook-yg7-2in1-14ill10-16gb512gb-silver/262001866.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1000,
+      "currency": "EUR",
+      "availability": "esaurito",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 5",
+          "model": null,
+          "tier": "Ultra 5",
+          "boostClock": 4.5,
+          "label": "Core Ultra 5"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "Intel Arc Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+",
+          "panel": "OLED",
+          "touch": true
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-09T18:53:36.162Z",
+      "firstSeenAt": "2026-12-07T16:54:35.579Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-07",
+          "p": 924
+        },
+        {
+          "d": "2026-12-08",
+          "p": 924
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1000
+        }
+      ],
+      "lowestEver": 924,
+      "highestEver": 1000,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 3,
+      "priceChange": {
+        "from": 924,
+        "to": 1000,
+        "deltaPct": 8,
+        "since": "2026-12-08T16:36:53.347Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 52,
+      "valueScore": 65,
+      "badges": [
+        "esaurito"
+      ],
+      "highlights": [
+        "Core Ultra 5",
+        "Intel Arc Graphics",
+        "16 GB",
+        "512 GB SSD",
+        "14\" Full HD+"
       ]
     },
     {
@@ -986,7 +1018,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -1008,19 +1040,17 @@
         {
           "d": "2026-12-08",
           "p": 1000
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1000
         }
       ],
       "lowestEver": 912,
       "highestEver": 1000,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 5,
-      "priceChange": {
-        "from": 912,
-        "to": 1000,
-        "deltaPct": 10,
-        "since": "2026-12-07T16:54:35.579Z"
-      },
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
@@ -1033,97 +1063,6 @@
         "512 GB SSD",
         "14\" Full HD+"
       ]
-    },
-    {
-      "id": "4ffddabe13593e81",
-      "modelKey": "da23f80e7a59433c",
-      "category": "laptop",
-      "title": "Notebook IDEAPAD SLIM 3 83UR00F5IX 15,3''-Cosmic Blue",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw63f55ce0/hi-res/262014186.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-83ur00f5ix-15-3---cosmic-blue/262014186.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1004,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 5",
-          "model": null,
-          "tier": "Ultra 5",
-          "boostClock": 4.4,
-          "label": "Core Ultra 5"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 15.3,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "panel": "OLED",
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.3"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 1004
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1004
-        }
-      ],
-      "lowestEver": 1004,
-      "highestEver": 1004,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 52,
-      "valueScore": 65,
-      "badges": [],
-      "highlights": [
-        "Core Ultra 5",
-        "Intel Graphics",
-        "16 GB",
-        "512 GB SSD",
-        "15,3\" Full HD+"
-      ],
-      "isStale": true,
-      "staleDays": 3
     },
     {
       "id": "43064aa135241d9f",
@@ -1182,7 +1121,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -1204,19 +1143,17 @@
         {
           "d": "2026-12-08",
           "p": 1139
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1139
         }
       ],
       "lowestEver": 810,
       "highestEver": 1139,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 5,
-      "priceChange": {
-        "from": 810,
-        "to": 1139,
-        "deltaPct": 41,
-        "since": "2026-12-07T16:54:35.579Z"
-      },
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
@@ -1231,291 +1168,18 @@
       ]
     },
     {
-      "id": "e2136be83345ae25",
-      "modelKey": "4b5c156acd1aca2e",
-      "category": "desktop",
-      "title": "PC Desktop ASPIRE C24A-GRPL-Bianco",
-      "brand": "Acer",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwf05e7d32/hi-res/262005712.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/acer---pc-desktop-aspire-c24a-grpl-bianco/262005712.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1170,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core i5",
-          "model": "13420H",
-          "tier": "i5",
-          "boostClock": 4.6,
-          "label": "Core i5-13420H"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "UHD Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "width": 1920,
-          "height": 1080,
-          "resolution": "1920x1080",
-          "resolutionLabel": "Full HD",
-          "refreshHz": 120
-        },
-        "os": "Windows 11",
-        "chassis": {
-          "formFactor": "All-in-One"
-        },
-        "connectivity": {
-          "wifi": "Wi-Fi 6"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 1170
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1170
-        }
-      ],
-      "lowestEver": 1170,
-      "highestEver": 1170,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 40,
-      "valueScore": 0,
-      "badges": [],
-      "highlights": [
-        "Core i5-13420H",
-        "UHD Graphics",
-        "8 GB",
-        "512 GB SSD",
-        "All-in-One"
-      ],
-      "isStale": true,
-      "staleDays": 3
-    },
-    {
-      "id": "d8f112f81b9b6cb5",
-      "modelKey": "d23404049fb8bbe6",
-      "category": "laptop",
-      "title": "Notebook IDEAPAD SLIM 5 83S2006GIX 16''-Cosmic Blue",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw414b309d/hi-res/262014187.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-5--83s2006gix-16---cosmic-blue/262014187.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1192,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen AI 7",
-          "model": null,
-          "tier": "ryzen 7",
-          "boostClock": 4.6,
-          "label": "Ryzen AI 7"
-        },
-        "gpu": {
-          "brand": "AMD",
-          "series": "Integrata",
-          "model": "Radeon 840M",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 16,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "panel": "OLED",
-          "brightnessNits": 500
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.4"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 1192
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1192
-        }
-      ],
-      "lowestEver": 1192,
-      "highestEver": 1192,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 60,
-      "valueScore": 78,
-      "badges": [],
-      "highlights": [
-        "Ryzen AI 7",
-        "Radeon 840M",
-        "16 GB",
-        "512 GB SSD",
-        "16\" Full HD+"
-      ],
-      "isStale": true,
-      "staleDays": 3
-    },
-    {
-      "id": "a2594c1ad5b27878",
-      "modelKey": "b834609522271f22",
-      "category": "laptop",
-      "title": "Notebook IDEAPAD IP 5 2-IN-1 83KT009RIX 14''-Luna Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw3e838197/hi-res/262014181.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/lenovo---notebook-ideapad-ip-5-2-in-1-83kt009rix-14---luna-grey/262014181.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1205,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen AI 5",
-          "model": null,
-          "tier": "ryzen 5",
-          "boostClock": 4.5,
-          "label": "Ryzen AI 5"
-        },
-        "gpu": {
-          "brand": "AMD",
-          "series": "Integrata",
-          "model": "Radeon 820M",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.3"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 1205
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1205
-        }
-      ],
-      "lowestEver": 1205,
-      "highestEver": 1205,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 52,
-      "valueScore": 45,
-      "badges": [],
-      "highlights": [
-        "Ryzen AI 5",
-        "Radeon 820M",
-        "16 GB",
-        "512 GB SSD",
-        "14\" Full HD+"
-      ],
-      "isStale": true,
-      "staleDays": 3
-    },
-    {
-      "id": "d72c2cbf498c0cd7",
+      "id": "1e62a3509f5f6b00",
       "modelKey": "30a3316c405d76d9",
       "category": "laptop",
-      "title": "Notebook YOGA SLIM 7 83QM00BHIX 14'' Intel Core U5-Luna Grey",
+      "title": "Notebook YGS7 14IPH11 AURA EDITION-LUNA GREY",
       "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw5d7ae845/hi-res/262014182.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-yoga-slim-7-83qm00bhix-14---intel-core-u5-luna-grey/262014182.html",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw98750209/hi-res/262009044.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ygs7-14iph11-aura-edition-luna-grey/262009044.html",
       "store": {
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1306,
+      "price": 1379,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1559,132 +1223,33 @@
         }
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
+      "firstSeenAt": "2026-12-09T18:53:36.162Z",
       "priceHistory": [
         {
-          "d": "2026-12-04",
-          "p": 1306
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1306
+          "d": "2026-12-09",
+          "p": 1379
         }
       ],
-      "lowestEver": 1306,
-      "highestEver": 1306,
+      "lowestEver": 1379,
+      "highestEver": 1379,
       "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
+      "isNew": true,
+      "daysTracked": 1,
       "discountPct": 0,
       "discountSource": "nessuno",
-      "variants": [
-        {
-          "title": "Notebook YGS7 14IPH11 AURA EDITION-LUNA GREY",
-          "price": 1379,
-          "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ygs7-14iph11-aura-edition-luna-grey/262009044.html"
-        }
-      ],
       "hardwareScore": 52,
-      "valueScore": 37,
-      "badges": [],
+      "valueScore": 32,
+      "badges": [
+        "novita"
+      ],
       "highlights": [
         "Core Ultra 5",
         "Intel Graphics",
         "16 GB",
         "512 GB SSD",
         "14\" Full HD+"
-      ],
-      "isStale": true,
-      "staleDays": 3
-    },
-    {
-      "id": "9cf94e1ef1b84b30",
-      "modelKey": "22355cd2fc162efb",
-      "category": "laptop",
-      "title": "Notebook YOGA SLIM 7 83R000A0IX 14'' Intel Core U7-Luna Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw35438ab9/hi-res/262014184.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-yoga-slim-7-83r000a0ix-14---intel-core-u7-luna-grey/262014184.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1361,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 7",
-          "model": null,
-          "tier": "Ultra 7",
-          "boostClock": 5,
-          "label": "Core Ultra 7"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Arc Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "panel": "OLED"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "5.4"
-        }
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 1361
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1361
-        }
-      ],
-      "lowestEver": 1361,
-      "highestEver": 1361,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 57,
-      "valueScore": 52,
-      "badges": [],
-      "highlights": [
-        "Core Ultra 7",
-        "Intel Arc Graphics",
-        "16 GB",
-        "512 GB SSD",
-        "14\" Full HD+"
-      ],
-      "isStale": true,
-      "staleDays": 3
+      ]
     },
     {
       "id": "7108e1f54f6e5032",
@@ -1744,7 +1309,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -1758,13 +1323,17 @@
         {
           "d": "2026-12-08",
           "p": 1449
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1449
         }
       ],
       "lowestEver": 1449,
       "highestEver": 1449,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -1779,274 +1348,6 @@
         "512 GB SSD",
         "15,6\" Full HD"
       ]
-    },
-    {
-      "id": "198c8c0d791bb270",
-      "modelKey": "13c6c1e37a47696b",
-      "category": "laptop",
-      "title": "Notebook YOGA SLIM 7 83R0009YIX 14'' Intel Core U7-Luna Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw2ec78348/hi-res/262014183.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-yoga-slim-7-83r0009yix-14---intel-core-u7-luna-grey/262014183.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1459,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 7",
-          "model": null,
-          "tier": "Ultra 7",
-          "boostClock": 5,
-          "label": "Core Ultra 7"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Arc Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 1000
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "panel": "OLED"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "5.4"
-        }
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 1459
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1459
-        }
-      ],
-      "lowestEver": 1459,
-      "highestEver": 1459,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 59,
-      "valueScore": 51,
-      "badges": [],
-      "highlights": [
-        "Core Ultra 7",
-        "Intel Arc Graphics",
-        "16 GB",
-        "1000 GB SSD",
-        "14\" Full HD+"
-      ],
-      "isStale": true,
-      "staleDays": 3
-    },
-    {
-      "id": "46d762c20b8baf79",
-      "modelKey": "e9d3d2b136080247",
-      "category": "laptop",
-      "title": "Notebook YOGA 9 2in1 83SE0039IX 14'' Intel Core U7-Cosmic Blue",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw273632f7/hi-res/262014185.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/lenovo---notebook-yoga-9-2in1-83se0039ix-14---intel-core-u7-cosmic-blue/262014185.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 2335,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 7",
-          "model": null,
-          "tier": "Ultra 7",
-          "boostClock": 4.7,
-          "label": "Core Ultra 7"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 32
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "panel": "OLED",
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "5.4"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 2335
-        },
-        {
-          "d": "2026-12-05",
-          "p": 2335
-        }
-      ],
-      "lowestEver": 2335,
-      "highestEver": 2335,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 58,
-      "valueScore": 4,
-      "badges": [],
-      "highlights": [
-        "Core Ultra 7",
-        "Intel Graphics",
-        "32 GB",
-        "512 GB SSD",
-        "14\""
-      ],
-      "isStale": true,
-      "staleDays": 3
-    },
-    {
-      "id": "9999656e2b24352b",
-      "modelKey": "7b31fee4b4cc1b1e",
-      "category": "laptop",
-      "title": "Notebook LEGION PRO 7 83F500TBIX 16'' Intel U9-Eclipse Black",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwaffa1a4b/hi-res/262014192.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-gaming/lenovo---notebook-legion-pro-7-83f500tbix-16---intel-u9-eclipse-black/262014192.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 4919,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 9",
-          "model": null,
-          "tier": "Ultra 9",
-          "boostClock": 5.4,
-          "label": "Core Ultra 9"
-        },
-        "gpu": {
-          "brand": "NVIDIA",
-          "series": "GeForce RTX",
-          "model": "GeForce RTX 5080",
-          "type": "dedicata",
-          "generation": "RTX 5000"
-        },
-        "ram": {
-          "size": 32
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 2000
-          }
-        ],
-        "display": {
-          "sizeInch": 16,
-          "width": 2560,
-          "height": 1600,
-          "resolution": "2560x1600",
-          "resolutionLabel": "WQXGA",
-          "panel": "OLED"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "5.4"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 4919
-        },
-        {
-          "d": "2026-12-05",
-          "p": 4919
-        }
-      ],
-      "lowestEver": 4919,
-      "highestEver": 4919,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 89,
-      "valueScore": 14,
-      "badges": [],
-      "highlights": [
-        "Core Ultra 9",
-        "GeForce RTX 5080",
-        "32 GB",
-        "2000 GB SSD",
-        "16\" WQXGA"
-      ],
-      "isStale": true,
-      "staleDays": 3
     },
     {
       "id": "4f15391abde2daaa",
@@ -2095,7 +1396,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -2117,13 +1418,17 @@
         {
           "d": "2026-12-08",
           "p": 1599.99
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1599.99
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 1599.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -2189,7 +1494,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-06T14:20:28.912Z",
       "priceHistory": [
         {
@@ -2203,19 +1508,17 @@
         {
           "d": "2026-12-08",
           "p": 1749
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1749
         }
       ],
       "lowestEver": 1699,
       "highestEver": 1749,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 3,
-      "priceChange": {
-        "from": 1699,
-        "to": 1749,
-        "deltaPct": 3,
-        "since": "2026-12-07T16:54:35.579Z"
-      },
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 76,
@@ -2243,7 +1546,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1949,
+      "price": 2199,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -2287,7 +1590,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -2309,21 +1612,28 @@
         {
           "d": "2026-12-08",
           "p": 1949
+        },
+        {
+          "d": "2026-12-09",
+          "p": 2199
         }
       ],
       "lowestEver": 1949,
-      "highestEver": 1949,
-      "isLowestEver": true,
+      "highestEver": 2199,
+      "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
+      "priceChange": {
+        "from": 1949,
+        "to": 2199,
+        "deltaPct": 13,
+        "since": "2026-12-08T16:36:53.347Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
-      "valueScore": 89,
-      "badges": [
-        "minimo storico",
-        "ottimo affare"
-      ],
+      "valueScore": 0,
+      "badges": [],
       "highlights": [
         "Core Ultra 7",
         "GeForce RTX 5060 TI",
@@ -2375,7 +1685,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-08T16:36:53.347Z",
+      "seenAt": "2026-12-09T18:53:36.162Z",
       "firstSeenAt": "2026-12-04T05:53:07.602Z",
       "priceHistory": [
         {
@@ -2397,13 +1707,17 @@
         {
           "d": "2026-12-08",
           "p": 779
+        },
+        {
+          "d": "2026-12-09",
+          "p": 779
         }
       ],
       "lowestEver": 779,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "variants": [
@@ -2414,7 +1728,7 @@
         }
       ],
       "hardwareScore": 47,
-      "valueScore": 79,
+      "valueScore": 24,
       "badges": [
         "minimo storico"
       ],
@@ -2424,77 +1738,6 @@
         "512 GB SSD",
         "All-in-One"
       ]
-    },
-    {
-      "id": "5214b6e8a16c2453",
-      "modelKey": "a850b33e45c498e2",
-      "category": "desktop",
-      "title": "Desktop MAG INFINITE E1 14NVL5-104EU-Nero",
-      "brand": "MSI",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwf4f4d2b5/hi-res/252012864.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/msi---desktop-mag-infinite-e1-14nvl5-104eu-nero/252012864.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1299,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core i5",
-          "model": null,
-          "tier": "i5",
-          "boostClock": 4.7,
-          "label": "Core i5"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 1000
-          }
-        ],
-        "os": "Windows 11",
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 44,
-      "seenAt": "2026-12-05T14:16:25.107Z",
-      "firstSeenAt": "2026-12-04T05:53:07.602Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-04",
-          "p": 1299
-        },
-        {
-          "d": "2026-12-05",
-          "p": 1299
-        }
-      ],
-      "lowestEver": 1299,
-      "highestEver": 1299,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 2,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 52,
-      "valueScore": 42,
-      "badges": [],
-      "highlights": [
-        "Core i5",
-        "16 GB",
-        "1000 GB SSD"
-      ],
-      "isStale": true,
-      "staleDays": 3
     }
   ]
 }
