@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:52:15.254Z",
+  "generatedAt": "2026-12-14T22:26:20.534Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
@@ -13,7 +13,7 @@
     },
     "discounted": 1,
     "averageDiscount": 10,
-    "lowestEverCount": 12
+    "lowestEverCount": 13
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3848 in sitemap, 228 candidati, 60 scaricati (48 fissi disponibili)"
+        "3850 in sitemap, 223 candidati, 60 scaricati (47 fissi disponibili)"
       ]
     },
     {
@@ -110,7 +110,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -124,13 +124,17 @@
         {
           "d": "2026-12-13",
           "p": 1499
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1499
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "verifiedDiscount": {
         "referencePrice": 1669,
         "discountPct": 10
@@ -221,15 +225,14 @@
       "lowestEver": 599,
       "highestEver": 599,
       "isLowestEver": false,
-      "isNew": true,
+      "isNew": false,
       "daysTracked": 1,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
       "valueScore": 100,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Core Ultra 5",
@@ -237,7 +240,9 @@
         "16 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "49a1dbbcdb08a8a6",
@@ -331,7 +336,9 @@
         "8 GB",
         "512 GB SSD",
         "15,6\" Full HD"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "cd5145659365b956",
@@ -390,7 +397,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -404,13 +411,17 @@
         {
           "d": "2026-12-13",
           "p": 615
+        },
+        {
+          "d": "2026-12-14",
+          "p": 615
         }
       ],
       "lowestEver": 615,
       "highestEver": 615,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
@@ -480,7 +491,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -494,13 +505,17 @@
         {
           "d": "2026-12-13",
           "p": 899
+        },
+        {
+          "d": "2026-12-14",
+          "p": 899
         }
       ],
       "lowestEver": 899,
       "highestEver": 899,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -575,7 +590,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -589,13 +604,17 @@
         {
           "d": "2026-12-13",
           "p": 899.99
+        },
+        {
+          "d": "2026-12-14",
+          "p": 899.99
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 899.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -697,7 +716,9 @@
         "16 GB",
         "512 GB SSD",
         "16\" Full HD+"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "4210eca810285e9a",
@@ -760,26 +781,29 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-13T19:52:15.254Z",
       "priceHistory": [
         {
           "d": "2026-12-13",
+          "p": 949
+        },
+        {
+          "d": "2026-12-14",
           "p": 949
         }
       ],
       "lowestEver": 949,
       "highestEver": 949,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
       "valueScore": 93,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Core Ultra 7",
@@ -843,7 +867,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -857,13 +881,17 @@
         {
           "d": "2026-12-13",
           "p": 999.99
+        },
+        {
+          "d": "2026-12-14",
+          "p": 999.99
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 999.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -938,7 +966,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -952,13 +980,17 @@
         {
           "d": "2026-12-13",
           "p": 1000
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1000
         }
       ],
       "lowestEver": 1000,
       "highestEver": 1000,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
@@ -1028,11 +1060,15 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-12T20:40:29.782Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
           "d": "2026-12-12",
+          "p": 1099.99
+        },
+        {
+          "d": "2026-12-14",
           "p": 1099.99
         }
       ],
@@ -1040,7 +1076,7 @@
       "highestEver": 1099.99,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 1,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
@@ -1052,9 +1088,7 @@
         "16 GB",
         "1000 GB SSD",
         "14\""
-      ],
-      "isStale": true,
-      "staleDays": 0
+      ]
     },
     {
       "id": "1e62a3509f5f6b00",
@@ -1112,7 +1146,7 @@
         }
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1122,18 +1156,24 @@
         {
           "d": "2026-12-13",
           "p": 1379
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1379
         }
       ],
       "lowestEver": 1379,
       "highestEver": 1379,
-      "isLowestEver": false,
+      "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 2,
+      "daysTracked": 3,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 52,
       "valueScore": 28,
-      "badges": [],
+      "badges": [
+        "minimo storico"
+      ],
       "highlights": [
         "Core Ultra 5",
         "Intel Graphics",
@@ -1211,22 +1251,22 @@
       "lowestEver": 1999.99,
       "highestEver": 1999.99,
       "isLowestEver": false,
-      "isNew": true,
+      "isNew": false,
       "daysTracked": 1,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 70,
       "valueScore": 48,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core i7",
         "GeForce RTX 5070",
         "16 GB",
         "1000 GB SSD",
         "15,6\" Full HD"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "20308dfa488e692a",
@@ -1285,7 +1325,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1299,13 +1339,17 @@
         {
           "d": "2026-12-13",
           "p": 800
+        },
+        {
+          "d": "2026-12-14",
+          "p": 800
         }
       ],
       "lowestEver": 800,
       "highestEver": 800,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 47,
@@ -1369,7 +1413,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-12T20:40:29.782Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1379,19 +1423,17 @@
         {
           "d": "2026-12-12",
           "p": 1200
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1200
         }
       ],
       "lowestEver": 1059,
       "highestEver": 1200,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 2,
-      "priceChange": {
-        "from": 1059,
-        "to": 1200,
-        "deltaPct": 13,
-        "since": "2026-12-11T21:54:34.842Z"
-      },
+      "daysTracked": 3,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
@@ -1402,9 +1444,7 @@
         "16 GB",
         "512 GB SSD",
         "16\""
-      ],
-      "isStale": true,
-      "staleDays": 0
+      ]
     },
     {
       "id": "4f15391abde2daaa",
@@ -1453,7 +1493,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1467,13 +1507,17 @@
         {
           "d": "2026-12-13",
           "p": 1599.99
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1599.99
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 1599.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -1539,7 +1583,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1553,13 +1597,17 @@
         {
           "d": "2026-12-13",
           "p": 1749
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1749
         }
       ],
       "lowestEver": 1749,
       "highestEver": 1749,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 76,
@@ -1632,7 +1680,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1646,13 +1694,17 @@
         {
           "d": "2026-12-13",
           "p": 2199
+        },
+        {
+          "d": "2026-12-14",
+          "p": 2199
         }
       ],
       "lowestEver": 2199,
       "highestEver": 2199,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
@@ -1711,7 +1763,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-13T19:52:15.254Z",
+      "seenAt": "2026-12-14T22:26:20.534Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1725,13 +1777,17 @@
         {
           "d": "2026-12-13",
           "p": 779
+        },
+        {
+          "d": "2026-12-14",
+          "p": 779
         }
       ],
       "lowestEver": 779,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "variants": [
