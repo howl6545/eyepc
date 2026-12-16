@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:05:17.884Z",
+  "generatedAt": "2026-12-16T15:55:50.586Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
@@ -11,9 +11,9 @@
     "byStore": {
       "euronics": 20
     },
-    "discounted": 2,
-    "averageDiscount": 8,
-    "lowestEverCount": 16
+    "discounted": 4,
+    "averageDiscount": 12,
+    "lowestEverCount": 13
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3802 in sitemap, 228 candidati, 60 scaricati (48 fissi disponibili)"
+        "3817 in sitemap, 228 candidati, 60 scaricati (48 fissi disponibili)"
       ]
     },
     {
@@ -47,6 +47,111 @@
   ],
   "offers": [
     {
+      "id": "dd355f64aaf8de93",
+      "modelKey": "cd712d90279f56a9",
+      "category": "desktop",
+      "title": "Desktop ALL IN ONE 24-CR0071NL-Shell White",
+      "brand": "HP",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8940877f/hi-res/252005725.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/hp---desktop-all-in-one-24-cr0071nl-shell-white/252005725.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 649,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 5",
+          "model": null,
+          "tier": "ryzen 5",
+          "label": "Ryzen 5"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "os": "Windows 11",
+        "chassis": {
+          "formFactor": "All-in-One"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 56,
+      "seenAt": "2026-12-16T15:55:50.586Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 779
+        },
+        {
+          "d": "2026-12-12",
+          "p": 779
+        },
+        {
+          "d": "2026-12-13",
+          "p": 779
+        },
+        {
+          "d": "2026-12-14",
+          "p": 779
+        },
+        {
+          "d": "2026-12-16",
+          "p": 649
+        }
+      ],
+      "lowestEver": 649,
+      "highestEver": 779,
+      "isLowestEver": true,
+      "isNew": false,
+      "daysTracked": 5,
+      "priceChange": {
+        "from": 779,
+        "to": 649,
+        "deltaPct": -17,
+        "since": "2026-12-16T01:05:17.884Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 779,
+        "discountPct": 17
+      },
+      "discountPct": 17,
+      "listPrice": 779,
+      "discountSource": "storico",
+      "variants": [
+        {
+          "title": "PC Desktop OMNIDESK M02-0044NL-Gray Wood",
+          "price": 700,
+          "url": "https://www.euronics.it/informatica/pc-desktop/desktop/hp---pc-desktop-omnidesk-m02-0044nl-gray-wood/262002692.html"
+        }
+      ],
+      "hardwareScore": 47,
+      "valueScore": 100,
+      "badges": [
+        "minimo storico",
+        "ottimo affare"
+      ],
+      "highlights": [
+        "Ryzen 5",
+        "8 GB",
+        "512 GB SSD",
+        "All-in-One"
+      ]
+    },
+    {
       "id": "e37cddd7b2e0a8db",
       "modelKey": "ee91e591bb8f41ec",
       "category": "laptop",
@@ -58,7 +163,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1053,
+      "price": 1023,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -94,7 +199,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -111,29 +216,29 @@
         },
         {
           "d": "2026-12-16",
-          "p": 1053
+          "p": 1023
         }
       ],
-      "lowestEver": 1053,
+      "lowestEver": 1023,
       "highestEver": 1200,
       "isLowestEver": true,
       "isNew": false,
       "daysTracked": 4,
       "priceChange": {
-        "from": 1200,
-        "to": 1053,
-        "deltaPct": -12,
-        "since": "2026-12-14T22:26:20.534Z"
+        "from": 1053,
+        "to": 1023,
+        "deltaPct": -3,
+        "since": "2026-12-16T01:05:17.884Z"
       },
       "verifiedDiscount": {
         "referencePrice": 1200,
-        "discountPct": 12
+        "discountPct": 15
       },
-      "discountPct": 12,
+      "discountPct": 15,
       "listPrice": 1200,
       "discountSource": "storico",
       "hardwareScore": 49,
-      "valueScore": 41,
+      "valueScore": 44,
       "badges": [
         "minimo storico"
       ],
@@ -142,6 +247,118 @@
         "16 GB",
         "512 GB SSD",
         "16\""
+      ]
+    },
+    {
+      "id": "20308dfa488e692a",
+      "modelKey": "3723455196d58dd3",
+      "category": "desktop",
+      "title": "PC Desktop AIO A105 F0JS0021IX-Cloud Grey",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw7df194a5/hi-res/262005255.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/lenovo---pc-desktop-aio-a105-f0js0021ix-cloud-grey/262005255.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 699,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 5",
+          "model": null,
+          "tier": "ryzen 5",
+          "boostClock": 4.3,
+          "label": "Ryzen 5"
+        },
+        "gpu": {
+          "brand": "NVIDIA",
+          "series": "Professional",
+          "model": "NVIDIA RTX A105",
+          "type": "dedicata"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 23.8,
+          "width": 1920,
+          "height": 1080,
+          "resolution": "1920x1080",
+          "resolutionLabel": "Full HD"
+        },
+        "os": "Windows 11",
+        "chassis": {
+          "formFactor": "All-in-One"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-16T15:55:50.586Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 800
+        },
+        {
+          "d": "2026-12-12",
+          "p": 800
+        },
+        {
+          "d": "2026-12-13",
+          "p": 800
+        },
+        {
+          "d": "2026-12-14",
+          "p": 800
+        },
+        {
+          "d": "2026-12-16",
+          "p": 699
+        }
+      ],
+      "lowestEver": 699,
+      "highestEver": 800,
+      "isLowestEver": true,
+      "isNew": false,
+      "daysTracked": 5,
+      "priceChange": {
+        "from": 800,
+        "to": 699,
+        "deltaPct": -13,
+        "since": "2026-12-16T01:05:17.884Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 800,
+        "discountPct": 13
+      },
+      "discountPct": 13,
+      "listPrice": 800,
+      "discountSource": "storico",
+      "hardwareScore": 47,
+      "valueScore": 73,
+      "badges": [
+        "minimo storico"
+      ],
+      "highlights": [
+        "Ryzen 5",
+        "NVIDIA RTX A105",
+        "8 GB",
+        "512 GB SSD",
+        "All-in-One"
       ]
     },
     {
@@ -195,7 +412,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -224,12 +441,6 @@
       "isLowestEver": true,
       "isNew": false,
       "daysTracked": 5,
-      "priceChange": {
-        "from": 1749,
-        "to": 1699,
-        "deltaPct": -3,
-        "since": "2026-12-14T22:26:20.534Z"
-      },
       "verifiedDiscount": {
         "referencePrice": 1749,
         "discountPct": 3
@@ -263,7 +474,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1499,
+      "price": 1669,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -315,7 +526,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -341,16 +552,20 @@
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
-      "isLowestEver": true,
+      "isLowestEver": false,
       "isNew": false,
       "daysTracked": 5,
+      "priceChange": {
+        "from": 1499,
+        "to": 1669,
+        "deltaPct": 11,
+        "since": "2026-12-16T01:05:17.884Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 63,
-      "valueScore": 55,
-      "badges": [
-        "minimo storico"
-      ],
+      "valueScore": 45,
+      "badges": [],
       "highlights": [
         "Core Ultra 7",
         "Intel Arc Graphics",
@@ -601,7 +816,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -643,104 +858,6 @@
         "8 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
-      ]
-    },
-    {
-      "id": "dd09d600fca236ca",
-      "modelKey": "dc617054e9bb2040",
-      "category": "laptop",
-      "title": "Notebook OMNIBOOK 5 X360 14-FP0008NL Intel Core i3-Glacier Silver",
-      "brand": "HP",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw524878c1/hi-res/262007100.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/hp---notebook-omnibook-5-x360-14-fp0008nl-intel-core-i3-glacier-silver/262007100.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 899,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core i3",
-          "model": null,
-          "tier": "i3",
-          "boostClock": 4.5,
-          "label": "Core i3"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "UHD Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.4"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 899
-        },
-        {
-          "d": "2026-12-12",
-          "p": 899
-        },
-        {
-          "d": "2026-12-13",
-          "p": 899
-        },
-        {
-          "d": "2026-12-14",
-          "p": 899
-        },
-        {
-          "d": "2026-12-16",
-          "p": 899
-        }
-      ],
-      "lowestEver": 899,
-      "highestEver": 899,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 5,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 35,
-      "valueScore": 0,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Core i3",
-        "UHD Graphics",
-        "8 GB",
-        "512 GB SSD",
-        "14\""
       ]
     },
     {
@@ -802,7 +919,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -937,6 +1054,108 @@
       "staleDays": 2
     },
     {
+      "id": "dd09d600fca236ca",
+      "modelKey": "dc617054e9bb2040",
+      "category": "laptop",
+      "title": "Notebook OMNIBOOK 5 X360 14-FP0008NL Intel Core i3-Glacier Silver",
+      "brand": "HP",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw524878c1/hi-res/262007100.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/hp---notebook-omnibook-5-x360-14-fp0008nl-intel-core-i3-glacier-silver/262007100.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 900,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core i3",
+          "model": null,
+          "tier": "i3",
+          "boostClock": 4.5,
+          "label": "Core i3"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "UHD Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "touch": true
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-16T15:55:50.586Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 899
+        },
+        {
+          "d": "2026-12-12",
+          "p": 899
+        },
+        {
+          "d": "2026-12-13",
+          "p": 899
+        },
+        {
+          "d": "2026-12-14",
+          "p": 899
+        },
+        {
+          "d": "2026-12-16",
+          "p": 899
+        }
+      ],
+      "lowestEver": 899,
+      "highestEver": 899,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 5,
+      "priceChange": {
+        "from": 899,
+        "to": 900,
+        "deltaPct": 0,
+        "since": "2026-12-16T01:05:17.884Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 35,
+      "valueScore": 0,
+      "badges": [],
+      "highlights": [
+        "Core i3",
+        "UHD Graphics",
+        "8 GB",
+        "512 GB SSD",
+        "14\""
+      ]
+    },
+    {
       "id": "4210eca810285e9a",
       "modelKey": "39b05c302a48744a",
       "category": "laptop",
@@ -997,7 +1216,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-13T19:52:15.254Z",
       "priceHistory": [
         {
@@ -1088,7 +1307,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1191,7 +1410,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1289,7 +1508,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
@@ -1383,7 +1602,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-16T01:05:17.884Z",
       "priceHistory": [
         {
@@ -1394,14 +1613,13 @@
       "lowestEver": 1299,
       "highestEver": 1299,
       "isLowestEver": false,
-      "isNew": true,
+      "isNew": false,
       "daysTracked": 1,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 62,
       "valueScore": 66,
       "badges": [
-        "novita",
         "esaurito"
       ],
       "highlights": [
@@ -1593,107 +1811,6 @@
       "staleDays": 2
     },
     {
-      "id": "20308dfa488e692a",
-      "modelKey": "3723455196d58dd3",
-      "category": "desktop",
-      "title": "PC Desktop AIO A105 F0JS0021IX-Cloud Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw7df194a5/hi-res/262005255.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/lenovo---pc-desktop-aio-a105-f0js0021ix-cloud-grey/262005255.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 800,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 5",
-          "model": null,
-          "tier": "ryzen 5",
-          "boostClock": 4.3,
-          "label": "Ryzen 5"
-        },
-        "gpu": {
-          "brand": "NVIDIA",
-          "series": "Professional",
-          "model": "NVIDIA RTX A105",
-          "type": "dedicata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 23.8,
-          "width": 1920,
-          "height": 1080,
-          "resolution": "1920x1080",
-          "resolutionLabel": "Full HD"
-        },
-        "os": "Windows 11",
-        "chassis": {
-          "formFactor": "All-in-One"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 67,
-      "seenAt": "2026-12-16T01:05:17.884Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 800
-        },
-        {
-          "d": "2026-12-12",
-          "p": 800
-        },
-        {
-          "d": "2026-12-13",
-          "p": 800
-        },
-        {
-          "d": "2026-12-14",
-          "p": 800
-        },
-        {
-          "d": "2026-12-16",
-          "p": 800
-        }
-      ],
-      "lowestEver": 800,
-      "highestEver": 800,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 5,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 47,
-      "valueScore": 10,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Ryzen 5",
-        "NVIDIA RTX A105",
-        "8 GB",
-        "512 GB SSD",
-        "All-in-One"
-      ]
-    },
-    {
       "id": "4f15391abde2daaa",
       "modelKey": "54d2a6c1330651d6",
       "category": "laptop",
@@ -1740,7 +1857,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1795,7 +1912,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 2199,
+      "price": 2324,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1839,7 +1956,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-16T01:05:17.884Z",
+      "seenAt": "2026-12-16T15:55:50.586Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1865,115 +1982,26 @@
       ],
       "lowestEver": 2199,
       "highestEver": 2199,
-      "isLowestEver": true,
+      "isLowestEver": false,
       "isNew": false,
       "daysTracked": 5,
+      "priceChange": {
+        "from": 2199,
+        "to": 2324,
+        "deltaPct": 6,
+        "since": "2026-12-16T01:05:17.884Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
       "valueScore": 0,
-      "badges": [
-        "minimo storico"
-      ],
+      "badges": [],
       "highlights": [
         "Core Ultra 7",
         "GeForce RTX 5060 TI",
         "16 GB",
         "1 TB SSD + 1000 GB SSD",
         "Tower"
-      ]
-    },
-    {
-      "id": "dd355f64aaf8de93",
-      "modelKey": "cd712d90279f56a9",
-      "category": "desktop",
-      "title": "Desktop ALL IN ONE 24-CR0071NL-Shell White",
-      "brand": "HP",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8940877f/hi-res/252005725.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/hp---desktop-all-in-one-24-cr0071nl-shell-white/252005725.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 779,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 5",
-          "model": null,
-          "tier": "ryzen 5",
-          "label": "Ryzen 5"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "os": "Windows 11",
-        "chassis": {
-          "formFactor": "All-in-One"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 56,
-      "seenAt": "2026-12-16T01:05:17.884Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 779
-        },
-        {
-          "d": "2026-12-12",
-          "p": 779
-        },
-        {
-          "d": "2026-12-13",
-          "p": 779
-        },
-        {
-          "d": "2026-12-14",
-          "p": 779
-        },
-        {
-          "d": "2026-12-16",
-          "p": 779
-        }
-      ],
-      "lowestEver": 779,
-      "highestEver": 779,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 5,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "variants": [
-        {
-          "title": "PC Desktop OMNIDESK M02-0044NL-Gray Wood",
-          "price": 699,
-          "url": "https://www.euronics.it/informatica/pc-desktop/desktop/hp---pc-desktop-omnidesk-m02-0044nl-gray-wood/262002692.html"
-        }
-      ],
-      "hardwareScore": 47,
-      "valueScore": 21,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Ryzen 5",
-        "8 GB",
-        "512 GB SSD",
-        "All-in-One"
       ]
     }
   ]
