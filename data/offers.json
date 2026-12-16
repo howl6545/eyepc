@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T22:26:20.534Z",
+  "generatedAt": "2026-12-16T01:05:17.884Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 19,
+    "total": 20,
     "byCategory": {
-      "laptop": 15,
+      "laptop": 16,
       "desktop": 4
     },
     "byStore": {
-      "euronics": 19
+      "euronics": 20
     },
-    "discounted": 1,
-    "averageDiscount": 10,
-    "lowestEverCount": 13
+    "discounted": 2,
+    "averageDiscount": 8,
+    "lowestEverCount": 16
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3850 in sitemap, 223 candidati, 60 scaricati (47 fissi disponibili)"
+        "3802 in sitemap, 228 candidati, 60 scaricati (48 fissi disponibili)"
       ]
     },
     {
@@ -46,6 +46,211 @@
     }
   ],
   "offers": [
+    {
+      "id": "e37cddd7b2e0a8db",
+      "modelKey": "ee91e591bb8f41ec",
+      "category": "laptop",
+      "title": "Laptop Next Gen AI OMNIBOOK 3 16-BS0006NLX-Glacier Silver",
+      "brand": "HP",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw43ee17a0/hi-res/262009222.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/hp---laptop-next-gen-ai-omnibook-3-16-bs0006nlx-glacier-silver/262009222.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1053,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 5",
+          "model": null,
+          "tier": "Ultra 5",
+          "boostClock": 4.5,
+          "label": "Core Ultra 5"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 16
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "6.0"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-16T01:05:17.884Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 1059
+        },
+        {
+          "d": "2026-12-12",
+          "p": 1200
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1200
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1053
+        }
+      ],
+      "lowestEver": 1053,
+      "highestEver": 1200,
+      "isLowestEver": true,
+      "isNew": false,
+      "daysTracked": 4,
+      "priceChange": {
+        "from": 1200,
+        "to": 1053,
+        "deltaPct": -12,
+        "since": "2026-12-14T22:26:20.534Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 1200,
+        "discountPct": 12
+      },
+      "discountPct": 12,
+      "listPrice": 1200,
+      "discountSource": "storico",
+      "hardwareScore": 49,
+      "valueScore": 41,
+      "badges": [
+        "minimo storico"
+      ],
+      "highlights": [
+        "Core Ultra 5",
+        "16 GB",
+        "512 GB SSD",
+        "16\""
+      ]
+    },
+    {
+      "id": "9912c4949b1c7b59",
+      "modelKey": "71a7a2bae9797fa6",
+      "category": "desktop",
+      "title": "Desktop 17L Intel Core Ultra 7 LOQ TOWER 17IAX10-nero",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw3da0f28c/hi-res/262001985.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/lenovo---desktop-17l-intel-core-ultra-7-loq-tower-17iax10-nero/262001985.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1699,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 7",
+          "model": null,
+          "tier": "Ultra 7",
+          "boostClock": 5.2,
+          "label": "Core Ultra 7"
+        },
+        "gpu": {
+          "brand": "NVIDIA",
+          "series": "GeForce RTX",
+          "model": "GeForce RTX 5060 TI",
+          "type": "dedicata",
+          "generation": "RTX 5000"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 1000
+          }
+        ],
+        "os": "Windows 11",
+        "chassis": {
+          "formFactor": "Tower"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-16T01:05:17.884Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 1749
+        },
+        {
+          "d": "2026-12-12",
+          "p": 1749
+        },
+        {
+          "d": "2026-12-13",
+          "p": 1749
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1749
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1699
+        }
+      ],
+      "lowestEver": 1699,
+      "highestEver": 1749,
+      "isLowestEver": true,
+      "isNew": false,
+      "daysTracked": 5,
+      "priceChange": {
+        "from": 1749,
+        "to": 1699,
+        "deltaPct": -3,
+        "since": "2026-12-14T22:26:20.534Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 1749,
+        "discountPct": 3
+      },
+      "discountPct": 3,
+      "listPrice": 1749,
+      "discountSource": "storico",
+      "hardwareScore": 76,
+      "valueScore": 100,
+      "badges": [
+        "minimo storico",
+        "ottimo affare"
+      ],
+      "highlights": [
+        "Core Ultra 7",
+        "GeForce RTX 5060 TI",
+        "16 GB",
+        "1000 GB SSD",
+        "Tower"
+      ]
+    },
     {
       "id": "f56d866de57450b7",
       "modelKey": "f61a30092de57dc8",
@@ -110,7 +315,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -128,20 +333,19 @@
         {
           "d": "2026-12-14",
           "p": 1499
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1499
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
-      "verifiedDiscount": {
-        "referencePrice": 1669,
-        "discountPct": 10
-      },
-      "discountPct": 10,
-      "listPrice": 1669,
-      "discountSource": "storico",
+      "daysTracked": 5,
+      "discountPct": 0,
+      "discountSource": "nessuno",
       "hardwareScore": 63,
       "valueScore": 55,
       "badges": [
@@ -242,7 +446,7 @@
         "15,3\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "49a1dbbcdb08a8a6",
@@ -338,7 +542,7 @@
         "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "cd5145659365b956",
@@ -397,7 +601,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -415,13 +619,17 @@
         {
           "d": "2026-12-14",
           "p": 615
+        },
+        {
+          "d": "2026-12-16",
+          "p": 615
         }
       ],
       "lowestEver": 615,
       "highestEver": 615,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
@@ -491,7 +699,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -509,13 +717,17 @@
         {
           "d": "2026-12-14",
           "p": 899
+        },
+        {
+          "d": "2026-12-16",
+          "p": 899
         }
       ],
       "lowestEver": 899,
       "highestEver": 899,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -590,7 +802,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -608,13 +820,17 @@
         {
           "d": "2026-12-14",
           "p": 899.99
+        },
+        {
+          "d": "2026-12-16",
+          "p": 899.99
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 899.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -718,7 +934,7 @@
         "16\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "4210eca810285e9a",
@@ -781,7 +997,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-13T19:52:15.254Z",
       "priceHistory": [
         {
@@ -791,18 +1007,23 @@
         {
           "d": "2026-12-14",
           "p": 949
+        },
+        {
+          "d": "2026-12-16",
+          "p": 949
         }
       ],
       "lowestEver": 949,
       "highestEver": 949,
-      "isLowestEver": false,
+      "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 2,
+      "daysTracked": 3,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
       "valueScore": 93,
       "badges": [
+        "minimo storico",
         "ottimo affare"
       ],
       "highlights": [
@@ -867,7 +1088,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -885,13 +1106,17 @@
         {
           "d": "2026-12-14",
           "p": 999.99
+        },
+        {
+          "d": "2026-12-16",
+          "p": 999.99
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 999.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -966,7 +1191,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -984,13 +1209,17 @@
         {
           "d": "2026-12-14",
           "p": 1000
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1000
         }
       ],
       "lowestEver": 1000,
       "highestEver": 1000,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
@@ -1060,7 +1289,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
@@ -1070,24 +1299,117 @@
         {
           "d": "2026-12-14",
           "p": 1099.99
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1099.99
         }
       ],
       "lowestEver": 1099.99,
       "highestEver": 1099.99,
-      "isLowestEver": false,
+      "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 2,
+      "daysTracked": 3,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
       "valueScore": 41,
-      "badges": [],
+      "badges": [
+        "minimo storico"
+      ],
       "highlights": [
         "Core Ultra 5",
         "Intel Graphics",
         "16 GB",
         "1000 GB SSD",
         "14\""
+      ]
+    },
+    {
+      "id": "519d7b423ec7dbe5",
+      "modelKey": "75624eee9bb47207",
+      "category": "laptop",
+      "title": "Notebook LOQ 83JG00B6IX 15,6\" AMD Ryzen7-Luna Grey",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw1174cfb0/hi-res/252014098.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-gaming/lenovo---notebook-loq-83jg00b6ix-15-6-amd-ryzen7-luna-grey/252014098.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1299,
+      "currency": "EUR",
+      "availability": "esaurito",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 7",
+          "model": null,
+          "tier": "ryzen 7",
+          "boostClock": 5.1,
+          "label": "Ryzen 7"
+        },
+        "gpu": {
+          "brand": "NVIDIA",
+          "series": "GeForce RTX",
+          "model": "GeForce RTX 5050",
+          "type": "dedicata",
+          "generation": "RTX 5000"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 15.6,
+          "width": 1920,
+          "height": 1080,
+          "resolution": "1920x1080",
+          "resolutionLabel": "Full HD"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.3"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-16T01:05:17.884Z",
+      "firstSeenAt": "2026-12-16T01:05:17.884Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-16",
+          "p": 1299
+        }
+      ],
+      "lowestEver": 1299,
+      "highestEver": 1299,
+      "isLowestEver": false,
+      "isNew": true,
+      "daysTracked": 1,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 62,
+      "valueScore": 66,
+      "badges": [
+        "novita",
+        "esaurito"
+      ],
+      "highlights": [
+        "Ryzen 7",
+        "GeForce RTX 5050",
+        "16 GB",
+        "512 GB SSD",
+        "15,6\" Full HD"
       ]
     },
     {
@@ -1180,7 +1502,9 @@
         "16 GB",
         "512 GB SSD",
         "14\" Full HD+"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "891530102f5d9eaa",
@@ -1266,7 +1590,7 @@
         "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "20308dfa488e692a",
@@ -1325,7 +1649,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1343,17 +1667,21 @@
         {
           "d": "2026-12-14",
           "p": 800
+        },
+        {
+          "d": "2026-12-16",
+          "p": 800
         }
       ],
       "lowestEver": 800,
       "highestEver": 800,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 47,
-      "valueScore": 11,
+      "valueScore": 10,
       "badges": [
         "minimo storico"
       ],
@@ -1363,87 +1691,6 @@
         "8 GB",
         "512 GB SSD",
         "All-in-One"
-      ]
-    },
-    {
-      "id": "e37cddd7b2e0a8db",
-      "modelKey": "ee91e591bb8f41ec",
-      "category": "laptop",
-      "title": "Laptop Next Gen AI OMNIBOOK 3 16-BS0006NLX-Glacier Silver",
-      "brand": "HP",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw43ee17a0/hi-res/262009222.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/hp---laptop-next-gen-ai-omnibook-3-16-bs0006nlx-glacier-silver/262009222.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1200,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 5",
-          "model": null,
-          "tier": "Ultra 5",
-          "boostClock": 4.5,
-          "label": "Core Ultra 5"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 16
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "6.0"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 67,
-      "seenAt": "2026-12-14T22:26:20.534Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 1059
-        },
-        {
-          "d": "2026-12-12",
-          "p": 1200
-        },
-        {
-          "d": "2026-12-14",
-          "p": 1200
-        }
-      ],
-      "lowestEver": 1059,
-      "highestEver": 1200,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 3,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 49,
-      "valueScore": 30,
-      "badges": [],
-      "highlights": [
-        "Core Ultra 5",
-        "16 GB",
-        "512 GB SSD",
-        "16\""
       ]
     },
     {
@@ -1493,7 +1740,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1511,13 +1758,17 @@
         {
           "d": "2026-12-14",
           "p": 1599.99
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1599.99
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 1599.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -1530,98 +1781,6 @@
         "16 GB",
         "1000 GB SSD",
         "15,3\""
-      ]
-    },
-    {
-      "id": "9912c4949b1c7b59",
-      "modelKey": "71a7a2bae9797fa6",
-      "category": "desktop",
-      "title": "Desktop 17L Intel Core Ultra 7 LOQ TOWER 17IAX10-nero",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw3da0f28c/hi-res/262001985.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/lenovo---desktop-17l-intel-core-ultra-7-loq-tower-17iax10-nero/262001985.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1749,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 7",
-          "model": null,
-          "tier": "Ultra 7",
-          "boostClock": 5.2,
-          "label": "Core Ultra 7"
-        },
-        "gpu": {
-          "brand": "NVIDIA",
-          "series": "GeForce RTX",
-          "model": "GeForce RTX 5060 TI",
-          "type": "dedicata",
-          "generation": "RTX 5000"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 1000
-          }
-        ],
-        "os": "Windows 11",
-        "chassis": {
-          "formFactor": "Tower"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 67,
-      "seenAt": "2026-12-14T22:26:20.534Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 1749
-        },
-        {
-          "d": "2026-12-12",
-          "p": 1749
-        },
-        {
-          "d": "2026-12-13",
-          "p": 1749
-        },
-        {
-          "d": "2026-12-14",
-          "p": 1749
-        }
-      ],
-      "lowestEver": 1749,
-      "highestEver": 1749,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 4,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 76,
-      "valueScore": 100,
-      "badges": [
-        "minimo storico",
-        "ottimo affare"
-      ],
-      "highlights": [
-        "Core Ultra 7",
-        "GeForce RTX 5060 TI",
-        "16 GB",
-        "1000 GB SSD",
-        "Tower"
       ]
     },
     {
@@ -1680,7 +1839,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1698,13 +1857,17 @@
         {
           "d": "2026-12-14",
           "p": 2199
+        },
+        {
+          "d": "2026-12-16",
+          "p": 2199
         }
       ],
       "lowestEver": 2199,
       "highestEver": 2199,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
@@ -1763,7 +1926,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-14T22:26:20.534Z",
+      "seenAt": "2026-12-16T01:05:17.884Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1781,13 +1944,17 @@
         {
           "d": "2026-12-14",
           "p": 779
+        },
+        {
+          "d": "2026-12-16",
+          "p": 779
         }
       ],
       "lowestEver": 779,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 4,
+      "daysTracked": 5,
       "discountPct": 0,
       "discountSource": "nessuno",
       "variants": [
@@ -1798,7 +1965,7 @@
         }
       ],
       "hardwareScore": 47,
-      "valueScore": 24,
+      "valueScore": 21,
       "badges": [
         "minimo storico"
       ],
