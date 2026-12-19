@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:14:25.344Z",
+  "generatedAt": "2026-12-19T10:42:42.874Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
@@ -11,9 +11,9 @@
     "byStore": {
       "euronics": 17
     },
-    "discounted": 4,
-    "averageDiscount": 12,
-    "lowestEverCount": 14
+    "discounted": 5,
+    "averageDiscount": 9,
+    "lowestEverCount": 13
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3800 in sitemap, 228 candidati, 60 scaricati (47 fissi disponibili)"
+        "3816 in sitemap, 230 candidati, 60 scaricati (48 fissi disponibili)"
       ]
     },
     {
@@ -89,7 +89,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -119,13 +119,17 @@
         {
           "d": "2026-12-18",
           "p": 649
+        },
+        {
+          "d": "2026-12-19",
+          "p": 649
         }
       ],
       "lowestEver": 649,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 7,
+      "daysTracked": 8,
       "verifiedDiscount": {
         "referencePrice": 779,
         "discountPct": 17
@@ -201,7 +205,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -227,13 +231,17 @@
         {
           "d": "2026-12-18",
           "p": 1023
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1023
         }
       ],
       "lowestEver": 1023,
       "highestEver": 1200,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 6,
+      "daysTracked": 7,
       "verifiedDiscount": {
         "referencePrice": 1200,
         "discountPct": 15
@@ -254,36 +262,36 @@
       ]
     },
     {
-      "id": "20308dfa488e692a",
-      "modelKey": "3723455196d58dd3",
-      "category": "desktop",
-      "title": "PC Desktop AIO A105 F0JS0021IX-Cloud Grey",
+      "id": "49d9d30961650de5",
+      "modelKey": "05de799ff818ad9e",
+      "category": "laptop",
+      "title": "Notebook IDEAPAD 5 2-IN-1 83KX008GIX-Luna Grey",
       "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw7df194a5/hi-res/262005255.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/lenovo---pc-desktop-aio-a105-f0js0021ix-cloud-grey/262005255.html",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwb59e2e14/hi-res/262005244.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/lenovo---notebook-ideapad-5-2-in-1-83kx008gix-luna-grey/262005244.html",
       "store": {
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 699,
+      "price": 950,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
       "reviewCount": null,
       "specs": {
         "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 5",
+          "brand": "Intel",
+          "family": "Core i5",
           "model": null,
-          "tier": "ryzen 5",
-          "boostClock": 4.3,
-          "label": "Ryzen 5"
+          "tier": "i5",
+          "boostClock": 4.6,
+          "label": "Core i5"
         },
         "gpu": {
-          "brand": "NVIDIA",
-          "series": "Professional",
-          "model": "NVIDIA RTX A105",
-          "type": "dedicata"
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "UHD Graphics",
+          "type": "integrata"
         },
         "ram": {
           "size": 8
@@ -295,91 +303,102 @@
           }
         ],
         "display": {
-          "sizeInch": 23.8,
+          "sizeInch": 14,
           "width": 1920,
-          "height": 1080,
-          "resolution": "1920x1080",
-          "resolutionLabel": "Full HD"
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+",
+          "touch": true
         },
         "os": "Windows 11",
-        "chassis": {
-          "formFactor": "All-in-One"
+        "connectivity": {
+          "bluetooth": "5.2"
         },
         "ports": [
           "HDMI"
         ]
       },
-      "specsCompleteness": 67,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
           "d": "2026-12-11",
-          "p": 800
+          "p": 1000
         },
         {
           "d": "2026-12-12",
-          "p": 800
+          "p": 1000
         },
         {
           "d": "2026-12-13",
-          "p": 800
+          "p": 1000
         },
         {
           "d": "2026-12-14",
-          "p": 800
+          "p": 1000
         },
         {
           "d": "2026-12-16",
-          "p": 699
+          "p": 1000
         },
         {
           "d": "2026-12-17",
-          "p": 699
+          "p": 1000
         },
         {
           "d": "2026-12-18",
-          "p": 699
+          "p": 1000
+        },
+        {
+          "d": "2026-12-19",
+          "p": 950
         }
       ],
-      "lowestEver": 699,
-      "highestEver": 800,
+      "lowestEver": 950,
+      "highestEver": 1000,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 7,
-      "verifiedDiscount": {
-        "referencePrice": 800,
-        "discountPct": 13
+      "daysTracked": 8,
+      "priceChange": {
+        "from": 1000,
+        "to": 950,
+        "deltaPct": -5,
+        "since": "2026-12-18T11:14:25.344Z"
       },
-      "discountPct": 13,
-      "listPrice": 800,
+      "verifiedDiscount": {
+        "referencePrice": 1000,
+        "discountPct": 5
+      },
+      "discountPct": 5,
+      "listPrice": 1000,
       "discountSource": "storico",
-      "hardwareScore": 47,
-      "valueScore": 73,
+      "hardwareScore": 42,
+      "valueScore": 25,
       "badges": [
         "minimo storico"
       ],
       "highlights": [
-        "Ryzen 5",
-        "NVIDIA RTX A105",
+        "Core i5",
+        "UHD Graphics",
         "8 GB",
         "512 GB SSD",
-        "All-in-One"
+        "14\" Full HD+"
       ]
     },
     {
-      "id": "9912c4949b1c7b59",
-      "modelKey": "71a7a2bae9797fa6",
+      "id": "bc3c735ed26df90b",
+      "modelKey": "09700f072b79f02b",
       "category": "desktop",
-      "title": "Desktop 17L Intel Core Ultra 7 LOQ TOWER 17IAX10-nero",
+      "title": "PC Desktop LOQ 91AY007AYD-Luna Grey (Front Bezel), Raven",
       "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw3da0f28c/hi-res/262001985.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/lenovo---desktop-17l-intel-core-ultra-7-loq-tower-17iax10-nero/262001985.html",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwf01de7da/hi-res/262005248.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/lenovo---pc-desktop-loq-91ay007ayd-luna-grey-%28front-bezel%29--raven/262005248.html",
       "store": {
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1699,
+      "price": 2199,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -401,9 +420,14 @@
           "generation": "RTX 5000"
         },
         "ram": {
-          "size": 16
+          "size": 16,
+          "speed": 5600
         },
         "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 1024
+          },
           {
             "type": "SSD",
             "sizeGb": 1000
@@ -418,62 +442,196 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
           "d": "2026-12-11",
-          "p": 1749
+          "p": 2199
         },
         {
           "d": "2026-12-12",
-          "p": 1749
+          "p": 2199
         },
         {
           "d": "2026-12-13",
-          "p": 1749
+          "p": 2199
         },
         {
           "d": "2026-12-14",
-          "p": 1749
+          "p": 2199
         },
         {
           "d": "2026-12-16",
-          "p": 1699
+          "p": 2199
         },
         {
           "d": "2026-12-17",
-          "p": 1699
+          "p": 2324
         },
         {
           "d": "2026-12-18",
-          "p": 1699
+          "p": 2324
+        },
+        {
+          "d": "2026-12-19",
+          "p": 2199
         }
       ],
-      "lowestEver": 1699,
-      "highestEver": 1749,
+      "lowestEver": 2199,
+      "highestEver": 2324,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 7,
-      "verifiedDiscount": {
-        "referencePrice": 1749,
-        "discountPct": 3
+      "daysTracked": 8,
+      "priceChange": {
+        "from": 2324,
+        "to": 2199,
+        "deltaPct": -5,
+        "since": "2026-12-18T11:14:25.344Z"
       },
-      "discountPct": 3,
-      "listPrice": 1749,
+      "verifiedDiscount": {
+        "referencePrice": 2324,
+        "discountPct": 5
+      },
+      "discountPct": 5,
+      "listPrice": 2324,
       "discountSource": "storico",
-      "hardwareScore": 76,
-      "valueScore": 100,
+      "hardwareScore": 77,
+      "valueScore": 0,
       "badges": [
-        "minimo storico",
-        "ottimo affare"
+        "minimo storico"
       ],
       "highlights": [
         "Core Ultra 7",
         "GeForce RTX 5060 TI",
         "16 GB",
-        "1000 GB SSD",
+        "1 TB SSD + 1000 GB SSD",
         "Tower"
+      ]
+    },
+    {
+      "id": "cd5145659365b956",
+      "modelKey": "ddefd5592143a836",
+      "category": "laptop",
+      "title": "Notebook Ideapad Slim 3 IPS3 15ARP10 15,3\"-silver",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8be32390/hi-res/262001861.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-ips3-15arp10-15-3-silver/262001861.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 600,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 5",
+          "model": null,
+          "tier": "ryzen 5",
+          "boostClock": 4.55,
+          "label": "Ryzen 5"
+        },
+        "gpu": {
+          "brand": "AMD",
+          "series": "Integrata",
+          "model": "Radeon 610M",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 15.3,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.3"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-19T10:42:42.874Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 615
+        },
+        {
+          "d": "2026-12-12",
+          "p": 615
+        },
+        {
+          "d": "2026-12-13",
+          "p": 615
+        },
+        {
+          "d": "2026-12-14",
+          "p": 615
+        },
+        {
+          "d": "2026-12-16",
+          "p": 615
+        },
+        {
+          "d": "2026-12-17",
+          "p": 615
+        },
+        {
+          "d": "2026-12-18",
+          "p": 615
+        },
+        {
+          "d": "2026-12-19",
+          "p": 600
+        }
+      ],
+      "lowestEver": 600,
+      "highestEver": 615,
+      "isLowestEver": true,
+      "isNew": false,
+      "daysTracked": 8,
+      "priceChange": {
+        "from": 615,
+        "to": 600,
+        "deltaPct": -2,
+        "since": "2026-12-18T11:14:25.344Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 615,
+        "discountPct": 2
+      },
+      "discountPct": 2,
+      "listPrice": 615,
+      "discountSource": "storico",
+      "hardwareScore": 45,
+      "valueScore": 86,
+      "badges": [
+        "minimo storico",
+        "ottimo affare"
+      ],
+      "highlights": [
+        "Ryzen 5",
+        "Radeon 610M",
+        "8 GB",
+        "512 GB SSD",
+        "15,3\" Full HD+"
       ]
     },
     {
@@ -540,7 +698,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -570,13 +728,17 @@
         {
           "d": "2026-12-18",
           "p": 1669
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1669
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 7,
+      "daysTracked": 8,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 63,
@@ -588,115 +750,6 @@
         "32 GB LPDDR5",
         "512 GB SSD NVMe",
         "17\" WQXGA"
-      ]
-    },
-    {
-      "id": "cd5145659365b956",
-      "modelKey": "ddefd5592143a836",
-      "category": "laptop",
-      "title": "Notebook Ideapad Slim 3 IPS3 15ARP10 15,3\"-silver",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8be32390/hi-res/262001861.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-ips3-15arp10-15-3-silver/262001861.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 615,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 5",
-          "model": null,
-          "tier": "ryzen 5",
-          "boostClock": 4.55,
-          "label": "Ryzen 5"
-        },
-        "gpu": {
-          "brand": "AMD",
-          "series": "Integrata",
-          "model": "Radeon 610M",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 15.3,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.3"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 615
-        },
-        {
-          "d": "2026-12-12",
-          "p": 615
-        },
-        {
-          "d": "2026-12-13",
-          "p": 615
-        },
-        {
-          "d": "2026-12-14",
-          "p": 615
-        },
-        {
-          "d": "2026-12-16",
-          "p": 615
-        },
-        {
-          "d": "2026-12-17",
-          "p": 615
-        },
-        {
-          "d": "2026-12-18",
-          "p": 615
-        }
-      ],
-      "lowestEver": 615,
-      "highestEver": 615,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 7,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 45,
-      "valueScore": 83,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Ryzen 5",
-        "Radeon 610M",
-        "8 GB",
-        "512 GB SSD",
-        "15,3\" Full HD+"
       ]
     },
     {
@@ -758,7 +811,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -788,13 +841,17 @@
         {
           "d": "2026-12-18",
           "p": 899.99
+        },
+        {
+          "d": "2026-12-19",
+          "p": 899.99
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 899.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 7,
+      "daysTracked": 8,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -904,7 +961,7 @@
         "16\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 0
+      "staleDays": 1
     },
     {
       "id": "dd09d600fca236ca",
@@ -960,7 +1017,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -990,13 +1047,17 @@
         {
           "d": "2026-12-18",
           "p": 900
+        },
+        {
+          "d": "2026-12-19",
+          "p": 900
         }
       ],
       "lowestEver": 899,
       "highestEver": 900,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 7,
+      "daysTracked": 8,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -1108,7 +1169,7 @@
         "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "9fa71710055669cf",
@@ -1164,7 +1225,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1194,13 +1255,17 @@
         {
           "d": "2026-12-18",
           "p": 999.99
+        },
+        {
+          "d": "2026-12-19",
+          "p": 999.99
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 999.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 7,
+      "daysTracked": 8,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -1215,116 +1280,6 @@
         "16 GB",
         "1000 GB SSD",
         "16\""
-      ]
-    },
-    {
-      "id": "49d9d30961650de5",
-      "modelKey": "05de799ff818ad9e",
-      "category": "laptop",
-      "title": "Notebook IDEAPAD 5 2-IN-1 83KX008GIX-Luna Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwb59e2e14/hi-res/262005244.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/lenovo---notebook-ideapad-5-2-in-1-83kx008gix-luna-grey/262005244.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1000,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core i5",
-          "model": null,
-          "tier": "i5",
-          "boostClock": 4.6,
-          "label": "Core i5"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "UHD Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.2"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 1000
-        },
-        {
-          "d": "2026-12-12",
-          "p": 1000
-        },
-        {
-          "d": "2026-12-13",
-          "p": 1000
-        },
-        {
-          "d": "2026-12-14",
-          "p": 1000
-        },
-        {
-          "d": "2026-12-16",
-          "p": 1000
-        },
-        {
-          "d": "2026-12-17",
-          "p": 1000
-        },
-        {
-          "d": "2026-12-18",
-          "p": 1000
-        }
-      ],
-      "lowestEver": 1000,
-      "highestEver": 1000,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 7,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 42,
-      "valueScore": 21,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Core i5",
-        "UHD Graphics",
-        "8 GB",
-        "512 GB SSD",
-        "14\" Full HD+"
       ]
     },
     {
@@ -1381,7 +1336,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
@@ -1403,13 +1358,17 @@
         {
           "d": "2026-12-18",
           "p": 1099.99
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1099.99
         }
       ],
       "lowestEver": 1099.99,
       "highestEver": 1099.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
@@ -1483,7 +1442,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-16T01:05:17.884Z",
       "priceHistory": [
         {
@@ -1497,13 +1456,17 @@
         {
           "d": "2026-12-18",
           "p": 1299
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1299
         }
       ],
       "lowestEver": 1299,
       "highestEver": 1299,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 62,
@@ -1576,7 +1539,7 @@
         }
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1598,13 +1561,17 @@
         {
           "d": "2026-12-18",
           "p": 1379
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1379
         }
       ],
       "lowestEver": 1379,
       "highestEver": 1379,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 5,
+      "daysTracked": 6,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 52,
@@ -1618,6 +1585,123 @@
         "16 GB",
         "512 GB SSD",
         "14\" Full HD+"
+      ]
+    },
+    {
+      "id": "20308dfa488e692a",
+      "modelKey": "3723455196d58dd3",
+      "category": "desktop",
+      "title": "PC Desktop AIO A105 F0JS0021IX-Cloud Grey",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw7df194a5/hi-res/262005255.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/lenovo---pc-desktop-aio-a105-f0js0021ix-cloud-grey/262005255.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 800,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 5",
+          "model": null,
+          "tier": "ryzen 5",
+          "boostClock": 4.3,
+          "label": "Ryzen 5"
+        },
+        "gpu": {
+          "brand": "NVIDIA",
+          "series": "Professional",
+          "model": "NVIDIA RTX A105",
+          "type": "dedicata"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 23.8,
+          "width": 1920,
+          "height": 1080,
+          "resolution": "1920x1080",
+          "resolutionLabel": "Full HD"
+        },
+        "os": "Windows 11",
+        "chassis": {
+          "formFactor": "All-in-One"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-19T10:42:42.874Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 800
+        },
+        {
+          "d": "2026-12-12",
+          "p": 800
+        },
+        {
+          "d": "2026-12-13",
+          "p": 800
+        },
+        {
+          "d": "2026-12-14",
+          "p": 800
+        },
+        {
+          "d": "2026-12-16",
+          "p": 699
+        },
+        {
+          "d": "2026-12-17",
+          "p": 699
+        },
+        {
+          "d": "2026-12-18",
+          "p": 699
+        },
+        {
+          "d": "2026-12-19",
+          "p": 800
+        }
+      ],
+      "lowestEver": 699,
+      "highestEver": 800,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 8,
+      "priceChange": {
+        "from": 699,
+        "to": 800,
+        "deltaPct": 14,
+        "since": "2026-12-18T11:14:25.344Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 47,
+      "valueScore": 10,
+      "badges": [],
+      "highlights": [
+        "Ryzen 5",
+        "NVIDIA RTX A105",
+        "8 GB",
+        "512 GB SSD",
+        "All-in-One"
       ]
     },
     {
@@ -1667,7 +1751,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1697,13 +1781,17 @@
         {
           "d": "2026-12-18",
           "p": 1599.99
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1599.99
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 1599.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 7,
+      "daysTracked": 8,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -1719,18 +1807,18 @@
       ]
     },
     {
-      "id": "bc3c735ed26df90b",
-      "modelKey": "09700f072b79f02b",
+      "id": "9912c4949b1c7b59",
+      "modelKey": "71a7a2bae9797fa6",
       "category": "desktop",
-      "title": "PC Desktop LOQ 91AY007AYD-Luna Grey (Front Bezel), Raven",
+      "title": "Desktop 17L Intel Core Ultra 7 LOQ TOWER 17IAX10-nero",
       "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwf01de7da/hi-res/262005248.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/lenovo---pc-desktop-loq-91ay007ayd-luna-grey-%28front-bezel%29--raven/262005248.html",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw3da0f28c/hi-res/262001985.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/lenovo---desktop-17l-intel-core-ultra-7-loq-tower-17iax10-nero/262001985.html",
       "store": {
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 2324,
+      "price": 1799,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1752,14 +1840,9 @@
           "generation": "RTX 5000"
         },
         "ram": {
-          "size": 16,
-          "speed": 5600
+          "size": 16
         },
         "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 1024
-          },
           {
             "type": "SSD",
             "sizeGb": 1000
@@ -1774,53 +1857,63 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-18T11:14:25.344Z",
+      "seenAt": "2026-12-19T10:42:42.874Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
           "d": "2026-12-11",
-          "p": 2199
+          "p": 1749
         },
         {
           "d": "2026-12-12",
-          "p": 2199
+          "p": 1749
         },
         {
           "d": "2026-12-13",
-          "p": 2199
+          "p": 1749
         },
         {
           "d": "2026-12-14",
-          "p": 2199
+          "p": 1749
         },
         {
           "d": "2026-12-16",
-          "p": 2199
+          "p": 1699
         },
         {
           "d": "2026-12-17",
-          "p": 2324
+          "p": 1699
         },
         {
           "d": "2026-12-18",
-          "p": 2324
+          "p": 1699
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1799
         }
       ],
-      "lowestEver": 2199,
-      "highestEver": 2324,
+      "lowestEver": 1699,
+      "highestEver": 1799,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 7,
+      "daysTracked": 8,
+      "priceChange": {
+        "from": 1699,
+        "to": 1799,
+        "deltaPct": 6,
+        "since": "2026-12-18T11:14:25.344Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
-      "hardwareScore": 77,
-      "valueScore": 0,
+      "hardwareScore": 76,
+      "valueScore": 74,
       "badges": [],
       "highlights": [
         "Core Ultra 7",
         "GeForce RTX 5060 TI",
         "16 GB",
-        "1 TB SSD + 1000 GB SSD",
+        "1000 GB SSD",
         "Tower"
       ]
     }
