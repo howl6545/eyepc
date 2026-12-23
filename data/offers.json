@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T12:37:26.016Z",
+  "generatedAt": "2026-12-23T12:14:19.959Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 17,
+    "total": 16,
     "byCategory": {
-      "laptop": 13,
+      "laptop": 12,
       "desktop": 4
     },
     "byStore": {
-      "euronics": 17
+      "euronics": 16
     },
-    "discounted": 7,
-    "averageDiscount": 10,
-    "lowestEverCount": 13
+    "discounted": 5,
+    "averageDiscount": 9,
+    "lowestEverCount": 9
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3750 in sitemap, 224 candidati, 60 scaricati (46 fissi disponibili)"
+        "3710 in sitemap, 221 candidati, 60 scaricati (45 fissi disponibili)"
       ]
     },
     {
@@ -89,7 +89,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -135,13 +135,17 @@
         {
           "d": "2026-12-22",
           "p": 649
+        },
+        {
+          "d": "2026-12-23",
+          "p": 649
         }
       ],
       "lowestEver": 649,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 11,
+      "daysTracked": 12,
       "verifiedDiscount": {
         "referencePrice": 779,
         "discountPct": 17
@@ -167,128 +171,6 @@
         "8 GB",
         "512 GB SSD",
         "All-in-One"
-      ]
-    },
-    {
-      "id": "e37cddd7b2e0a8db",
-      "modelKey": "ee91e591bb8f41ec",
-      "category": "laptop",
-      "title": "Laptop Next Gen AI OMNIBOOK 3 16-BS0006NLX-Glacier Silver",
-      "brand": "HP",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw43ee17a0/hi-res/262009222.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/hp---laptop-next-gen-ai-omnibook-3-16-bs0006nlx-glacier-silver/262009222.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 900,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 5",
-          "model": null,
-          "tier": "Ultra 5",
-          "boostClock": 4.5,
-          "label": "Core Ultra 5"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 16
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "6.0"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 67,
-      "seenAt": "2026-12-22T12:37:26.016Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 1059
-        },
-        {
-          "d": "2026-12-12",
-          "p": 1200
-        },
-        {
-          "d": "2026-12-14",
-          "p": 1200
-        },
-        {
-          "d": "2026-12-16",
-          "p": 1023
-        },
-        {
-          "d": "2026-12-17",
-          "p": 1023
-        },
-        {
-          "d": "2026-12-18",
-          "p": 1023
-        },
-        {
-          "d": "2026-12-19",
-          "p": 1023
-        },
-        {
-          "d": "2026-12-20",
-          "p": 1023
-        },
-        {
-          "d": "2026-12-21",
-          "p": 1023
-        },
-        {
-          "d": "2026-12-22",
-          "p": 900
-        }
-      ],
-      "lowestEver": 900,
-      "highestEver": 1200,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 10,
-      "priceChange": {
-        "from": 1023,
-        "to": 900,
-        "deltaPct": -12,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
-      "verifiedDiscount": {
-        "referencePrice": 1059,
-        "discountPct": 15
-      },
-      "discountPct": 15,
-      "listPrice": 1059,
-      "discountSource": "storico",
-      "hardwareScore": 49,
-      "valueScore": 60,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Core Ultra 5",
-        "16 GB",
-        "512 GB SSD",
-        "16\""
       ]
     },
     {
@@ -348,7 +230,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -394,19 +276,17 @@
         {
           "d": "2026-12-22",
           "p": 699
+        },
+        {
+          "d": "2026-12-23",
+          "p": 699
         }
       ],
       "lowestEver": 699,
       "highestEver": 800,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 11,
-      "priceChange": {
-        "from": 800,
-        "to": 699,
-        "deltaPct": -13,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
+      "daysTracked": 12,
       "verifiedDiscount": {
         "referencePrice": 800,
         "discountPct": 13
@@ -425,139 +305,6 @@
         "8 GB",
         "512 GB SSD",
         "All-in-One"
-      ]
-    },
-    {
-      "id": "dd09d600fca236ca",
-      "modelKey": "dc617054e9bb2040",
-      "category": "laptop",
-      "title": "Notebook OMNIBOOK 5 X360 14-FP0008NL Intel Core i3-Glacier Silver",
-      "brand": "HP",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw524878c1/hi-res/262007100.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/hp---notebook-omnibook-5-x360-14-fp0008nl-intel-core-i3-glacier-silver/262007100.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 810,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core i3",
-          "model": null,
-          "tier": "i3",
-          "boostClock": 4.5,
-          "label": "Core i3"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "UHD Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.4"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-22T12:37:26.016Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 899
-        },
-        {
-          "d": "2026-12-12",
-          "p": 899
-        },
-        {
-          "d": "2026-12-13",
-          "p": 899
-        },
-        {
-          "d": "2026-12-14",
-          "p": 899
-        },
-        {
-          "d": "2026-12-16",
-          "p": 899
-        },
-        {
-          "d": "2026-12-17",
-          "p": 900
-        },
-        {
-          "d": "2026-12-18",
-          "p": 900
-        },
-        {
-          "d": "2026-12-19",
-          "p": 900
-        },
-        {
-          "d": "2026-12-20",
-          "p": 900
-        },
-        {
-          "d": "2026-12-21",
-          "p": 900
-        },
-        {
-          "d": "2026-12-22",
-          "p": 810
-        }
-      ],
-      "lowestEver": 810,
-      "highestEver": 900,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 11,
-      "priceChange": {
-        "from": 900,
-        "to": 810,
-        "deltaPct": -10,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
-      "verifiedDiscount": {
-        "referencePrice": 900,
-        "discountPct": 10
-      },
-      "discountPct": 10,
-      "listPrice": 900,
-      "discountSource": "storico",
-      "hardwareScore": 35,
-      "valueScore": 0,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Core i3",
-        "UHD Graphics",
-        "8 GB",
-        "512 GB SSD",
-        "14\""
       ]
     },
     {
@@ -690,144 +437,9 @@
         "16 GB",
         "1000 GB SSD",
         "Tower"
-      ]
-    },
-    {
-      "id": "cd5145659365b956",
-      "modelKey": "ddefd5592143a836",
-      "category": "laptop",
-      "title": "Notebook Ideapad Slim 3 IPS3 15ARP10 15,3\"-silver",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8be32390/hi-res/262001861.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-ips3-15arp10-15-3-silver/262001861.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 587,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 5",
-          "model": null,
-          "tier": "ryzen 5",
-          "boostClock": 4.55,
-          "label": "Ryzen 5"
-        },
-        "gpu": {
-          "brand": "AMD",
-          "series": "Integrata",
-          "model": "Radeon 610M",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 15.3,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.3"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-22T12:37:26.016Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 615
-        },
-        {
-          "d": "2026-12-12",
-          "p": 615
-        },
-        {
-          "d": "2026-12-13",
-          "p": 615
-        },
-        {
-          "d": "2026-12-14",
-          "p": 615
-        },
-        {
-          "d": "2026-12-16",
-          "p": 615
-        },
-        {
-          "d": "2026-12-17",
-          "p": 615
-        },
-        {
-          "d": "2026-12-18",
-          "p": 615
-        },
-        {
-          "d": "2026-12-19",
-          "p": 600
-        },
-        {
-          "d": "2026-12-20",
-          "p": 600
-        },
-        {
-          "d": "2026-12-21",
-          "p": 600
-        },
-        {
-          "d": "2026-12-22",
-          "p": 587
-        }
       ],
-      "lowestEver": 587,
-      "highestEver": 615,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 11,
-      "priceChange": {
-        "from": 600,
-        "to": 587,
-        "deltaPct": -2,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
-      "verifiedDiscount": {
-        "referencePrice": 615,
-        "discountPct": 5
-      },
-      "discountPct": 5,
-      "listPrice": 615,
-      "discountSource": "storico",
-      "hardwareScore": 45,
-      "valueScore": 94,
-      "badges": [
-        "minimo storico",
-        "ottimo affare"
-      ],
-      "highlights": [
-        "Ryzen 5",
-        "Radeon 610M",
-        "8 GB",
-        "512 GB SSD",
-        "15,3\" Full HD+"
-      ]
+      "isStale": true,
+      "staleDays": 0
     },
     {
       "id": "1e62a3509f5f6b00",
@@ -885,7 +497,7 @@
         }
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -923,19 +535,17 @@
         {
           "d": "2026-12-22",
           "p": 1311
+        },
+        {
+          "d": "2026-12-23",
+          "p": 1311
         }
       ],
       "lowestEver": 1311,
       "highestEver": 1379,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 9,
-      "priceChange": {
-        "from": 1379,
-        "to": 1311,
-        "deltaPct": -5,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
+      "daysTracked": 10,
       "verifiedDiscount": {
         "referencePrice": 1379,
         "discountPct": 5
@@ -944,7 +554,7 @@
       "listPrice": 1379,
       "discountSource": "storico",
       "hardwareScore": 52,
-      "valueScore": 31,
+      "valueScore": 37,
       "badges": [
         "minimo storico"
       ],
@@ -957,8 +567,132 @@
       ]
     },
     {
+      "id": "e37cddd7b2e0a8db",
+      "modelKey": "ee91e591bb8f41ec",
+      "category": "laptop",
+      "title": "Laptop Next Gen AI OMNIBOOK 3 16-BS0006NLX-Glacier Silver",
+      "brand": "HP",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw43ee17a0/hi-res/262009222.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/hp---laptop-next-gen-ai-omnibook-3-16-bs0006nlx-glacier-silver/262009222.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1023,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 5",
+          "model": null,
+          "tier": "Ultra 5",
+          "boostClock": 4.5,
+          "label": "Core Ultra 5"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 16
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "6.0"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 67,
+      "seenAt": "2026-12-23T12:14:19.959Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 1059
+        },
+        {
+          "d": "2026-12-12",
+          "p": 1200
+        },
+        {
+          "d": "2026-12-14",
+          "p": 1200
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1023
+        },
+        {
+          "d": "2026-12-17",
+          "p": 1023
+        },
+        {
+          "d": "2026-12-18",
+          "p": 1023
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1023
+        },
+        {
+          "d": "2026-12-20",
+          "p": 1023
+        },
+        {
+          "d": "2026-12-21",
+          "p": 1023
+        },
+        {
+          "d": "2026-12-22",
+          "p": 900
+        },
+        {
+          "d": "2026-12-23",
+          "p": 1023
+        }
+      ],
+      "lowestEver": 900,
+      "highestEver": 1200,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 11,
+      "priceChange": {
+        "from": 900,
+        "to": 1023,
+        "deltaPct": 14,
+        "since": "2026-12-22T12:37:26.016Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 1059,
+        "discountPct": 3
+      },
+      "discountPct": 3,
+      "listPrice": 1059,
+      "discountSource": "storico",
+      "hardwareScore": 49,
+      "valueScore": 50,
+      "badges": [],
+      "highlights": [
+        "Core Ultra 5",
+        "16 GB",
+        "512 GB SSD",
+        "16\""
+      ]
+    },
+    {
       "id": "f56d866de57450b7",
-      "modelKey": "f61a30092de57dc8",
+      "modelKey": "8ad3fb0a2cd0e558",
       "category": "laptop",
       "title": "Laptop 17Z90S-G Windows 11 Home 32GB-Nero",
       "brand": "LG",
@@ -989,8 +723,7 @@
           "type": "integrata"
         },
         "ram": {
-          "size": 32,
-          "type": "LPDDR5"
+          "size": 16
         },
         "storage": [
           {
@@ -1020,7 +753,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1066,24 +799,163 @@
         {
           "d": "2026-12-22",
           "p": 1669
+        },
+        {
+          "d": "2026-12-23",
+          "p": 1669
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 11,
+      "daysTracked": 12,
       "discountPct": 0,
       "discountSource": "nessuno",
-      "hardwareScore": 63,
-      "valueScore": 47,
+      "hardwareScore": 58,
+      "valueScore": 35,
       "badges": [],
       "highlights": [
         "Core Ultra 7",
         "Intel Arc Graphics",
-        "32 GB LPDDR5",
+        "16 GB",
         "512 GB SSD NVMe",
         "17\" WQXGA"
+      ]
+    },
+    {
+      "id": "cd5145659365b956",
+      "modelKey": "ddefd5592143a836",
+      "category": "laptop",
+      "title": "Notebook Ideapad Slim 3 IPS3 15ARP10 15,3\"-silver",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8be32390/hi-res/262001861.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-ips3-15arp10-15-3-silver/262001861.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 615,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 5",
+          "model": null,
+          "tier": "ryzen 5",
+          "boostClock": 4.55,
+          "label": "Ryzen 5"
+        },
+        "gpu": {
+          "brand": "AMD",
+          "series": "Integrata",
+          "model": "Radeon 610M",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 15.3,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.3"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-23T12:14:19.959Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 615
+        },
+        {
+          "d": "2026-12-12",
+          "p": 615
+        },
+        {
+          "d": "2026-12-13",
+          "p": 615
+        },
+        {
+          "d": "2026-12-14",
+          "p": 615
+        },
+        {
+          "d": "2026-12-16",
+          "p": 615
+        },
+        {
+          "d": "2026-12-17",
+          "p": 615
+        },
+        {
+          "d": "2026-12-18",
+          "p": 615
+        },
+        {
+          "d": "2026-12-19",
+          "p": 600
+        },
+        {
+          "d": "2026-12-20",
+          "p": 600
+        },
+        {
+          "d": "2026-12-21",
+          "p": 600
+        },
+        {
+          "d": "2026-12-22",
+          "p": 587
+        },
+        {
+          "d": "2026-12-23",
+          "p": 615
+        }
+      ],
+      "lowestEver": 587,
+      "highestEver": 615,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 12,
+      "priceChange": {
+        "from": 587,
+        "to": 615,
+        "deltaPct": 5,
+        "since": "2026-12-22T12:37:26.016Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 45,
+      "valueScore": 88,
+      "badges": [
+        "ottimo affare"
+      ],
+      "highlights": [
+        "Ryzen 5",
+        "Radeon 610M",
+        "8 GB",
+        "512 GB SSD",
+        "15,3\" Full HD+"
       ]
     },
     {
@@ -1145,7 +1017,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1191,13 +1063,17 @@
         {
           "d": "2026-12-22",
           "p": 899.99
+        },
+        {
+          "d": "2026-12-23",
+          "p": 899.99
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 899.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 11,
+      "daysTracked": 12,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -1307,7 +1183,7 @@
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
-      "valueScore": 60,
+      "valueScore": 64,
       "badges": [
         "minimo storico"
       ],
@@ -1317,6 +1193,138 @@
         "16 GB",
         "512 GB SSD",
         "16\" Full HD+"
+      ],
+      "isStale": true,
+      "staleDays": 0
+    },
+    {
+      "id": "dd09d600fca236ca",
+      "modelKey": "dc617054e9bb2040",
+      "category": "laptop",
+      "title": "Notebook OMNIBOOK 5 X360 14-FP0008NL Intel Core i3-Glacier Silver",
+      "brand": "HP",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw524878c1/hi-res/262007100.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-convertibili-2-in-1/hp---notebook-omnibook-5-x360-14-fp0008nl-intel-core-i3-glacier-silver/262007100.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 900,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core i3",
+          "model": null,
+          "tier": "i3",
+          "boostClock": 4.5,
+          "label": "Core i3"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "UHD Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "touch": true
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-23T12:14:19.959Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 899
+        },
+        {
+          "d": "2026-12-12",
+          "p": 899
+        },
+        {
+          "d": "2026-12-13",
+          "p": 899
+        },
+        {
+          "d": "2026-12-14",
+          "p": 899
+        },
+        {
+          "d": "2026-12-16",
+          "p": 899
+        },
+        {
+          "d": "2026-12-17",
+          "p": 900
+        },
+        {
+          "d": "2026-12-18",
+          "p": 900
+        },
+        {
+          "d": "2026-12-19",
+          "p": 900
+        },
+        {
+          "d": "2026-12-20",
+          "p": 900
+        },
+        {
+          "d": "2026-12-21",
+          "p": 900
+        },
+        {
+          "d": "2026-12-22",
+          "p": 810
+        },
+        {
+          "d": "2026-12-23",
+          "p": 900
+        }
+      ],
+      "lowestEver": 810,
+      "highestEver": 900,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 12,
+      "priceChange": {
+        "from": 810,
+        "to": 900,
+        "deltaPct": 11,
+        "since": "2026-12-22T12:37:26.016Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 35,
+      "valueScore": 0,
+      "badges": [],
+      "highlights": [
+        "Core i3",
+        "UHD Graphics",
+        "8 GB",
+        "512 GB SSD",
+        "14\""
       ]
     },
     {
@@ -1373,7 +1381,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1419,13 +1427,17 @@
         {
           "d": "2026-12-22",
           "p": 999.99
+        },
+        {
+          "d": "2026-12-23",
+          "p": 999.99
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 999.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 11,
+      "daysTracked": 12,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -1454,7 +1466,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1007,
+      "price": 1000,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1500,7 +1512,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1546,23 +1558,27 @@
         {
           "d": "2026-12-22",
           "p": 1007
+        },
+        {
+          "d": "2026-12-23",
+          "p": 1000
         }
       ],
       "lowestEver": 950,
       "highestEver": 1007,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 11,
+      "daysTracked": 12,
       "priceChange": {
-        "from": 950,
-        "to": 1007,
-        "deltaPct": 6,
-        "since": "2026-12-21T12:54:10.117Z"
+        "from": 1007,
+        "to": 1000,
+        "deltaPct": -1,
+        "since": "2026-12-22T12:37:26.016Z"
       },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
-      "valueScore": 14,
+      "valueScore": 22,
       "badges": [],
       "highlights": [
         "Core i5",
@@ -1626,7 +1642,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
@@ -1664,17 +1680,21 @@
         {
           "d": "2026-12-22",
           "p": 1099.99
+        },
+        {
+          "d": "2026-12-23",
+          "p": 1099.99
         }
       ],
       "lowestEver": 1099.99,
       "highestEver": 1099.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 9,
+      "daysTracked": 10,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
-      "valueScore": 41,
+      "valueScore": 46,
       "badges": [
         "minimo storico"
       ],
@@ -1685,107 +1705,6 @@
         "1000 GB SSD",
         "14\""
       ]
-    },
-    {
-      "id": "519d7b423ec7dbe5",
-      "modelKey": "75624eee9bb47207",
-      "category": "laptop",
-      "title": "Notebook LOQ 83JG00B6IX 15,6\" AMD Ryzen7-Luna Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw1174cfb0/hi-res/252014098.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook-gaming/lenovo---notebook-loq-83jg00b6ix-15-6-amd-ryzen7-luna-grey/252014098.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1299,
-      "currency": "EUR",
-      "availability": "esaurito",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 7",
-          "model": null,
-          "tier": "ryzen 7",
-          "boostClock": 5.1,
-          "label": "Ryzen 7"
-        },
-        "gpu": {
-          "brand": "NVIDIA",
-          "series": "GeForce RTX",
-          "model": "GeForce RTX 5050",
-          "type": "dedicata",
-          "generation": "RTX 5000"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 15.6,
-          "width": 1920,
-          "height": 1080,
-          "resolution": "1920x1080",
-          "resolutionLabel": "Full HD"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.3"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-19T10:42:42.874Z",
-      "firstSeenAt": "2026-12-16T01:05:17.884Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-16",
-          "p": 1299
-        },
-        {
-          "d": "2026-12-17",
-          "p": 1299
-        },
-        {
-          "d": "2026-12-18",
-          "p": 1299
-        },
-        {
-          "d": "2026-12-19",
-          "p": 1299
-        }
-      ],
-      "lowestEver": 1299,
-      "highestEver": 1299,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 4,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 62,
-      "valueScore": 73,
-      "badges": [
-        "minimo storico",
-        "esaurito"
-      ],
-      "highlights": [
-        "Ryzen 7",
-        "GeForce RTX 5050",
-        "16 GB",
-        "512 GB SSD",
-        "15,6\" Full HD"
-      ],
-      "isStale": true,
-      "staleDays": 3
     },
     {
       "id": "891530102f5d9eaa",
@@ -1861,7 +1780,7 @@
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 70,
-      "valueScore": 50,
+      "valueScore": 54,
       "badges": [],
       "highlights": [
         "Core i7",
@@ -1871,7 +1790,7 @@
         "15,6\" Full HD"
       ],
       "isStale": true,
-      "staleDays": 0
+      "staleDays": 1
     },
     {
       "id": "4f15391abde2daaa",
@@ -1920,7 +1839,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1966,17 +1885,21 @@
         {
           "d": "2026-12-22",
           "p": 1599.99
+        },
+        {
+          "d": "2026-12-23",
+          "p": 1599.99
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 1599.99,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 11,
+      "daysTracked": 12,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
-      "valueScore": 29,
+      "valueScore": 35,
       "badges": [
         "minimo storico"
       ],
@@ -2043,7 +1966,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-22T12:37:26.016Z",
+      "seenAt": "2026-12-23T12:14:19.959Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -2089,19 +2012,17 @@
         {
           "d": "2026-12-22",
           "p": 2324
+        },
+        {
+          "d": "2026-12-23",
+          "p": 2324
         }
       ],
       "lowestEver": 2199,
       "highestEver": 2324,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 11,
-      "priceChange": {
-        "from": 2199,
-        "to": 2324,
-        "deltaPct": 6,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
+      "daysTracked": 12,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
