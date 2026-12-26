@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-25T12:07:43.505Z",
+  "generatedAt": "2026-12-26T11:37:50.910Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 16,
+    "total": 17,
     "byCategory": {
-      "laptop": 12,
+      "laptop": 13,
       "desktop": 4
     },
     "byStore": {
-      "euronics": 16
+      "euronics": 17
     },
     "discounted": 5,
     "averageDiscount": 8,
-    "lowestEverCount": 6
+    "lowestEverCount": 4
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3720 in sitemap, 213 candidati, 60 scaricati (42 fissi disponibili)"
+        "3719 in sitemap, 213 candidati, 60 scaricati (41 fissi disponibili)"
       ]
     },
     {
@@ -89,7 +89,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -147,13 +147,17 @@
         {
           "d": "2026-12-25",
           "p": 649
+        },
+        {
+          "d": "2026-12-26",
+          "p": 649
         }
       ],
       "lowestEver": 649,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "verifiedDiscount": {
         "referencePrice": 779,
         "discountPct": 17
@@ -319,7 +323,7 @@
         "All-in-One"
       ],
       "isStale": true,
-      "staleDays": 0
+      "staleDays": 1
     },
     {
       "id": "9912c4949b1c7b59",
@@ -453,7 +457,7 @@
         "Tower"
       ],
       "isStale": true,
-      "staleDays": 2
+      "staleDays": 3
     },
     {
       "id": "1e62a3509f5f6b00",
@@ -511,7 +515,7 @@
         }
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -561,13 +565,17 @@
         {
           "d": "2026-12-25",
           "p": 1311
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1311
         }
       ],
       "lowestEver": 1311,
       "highestEver": 1379,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 12,
+      "daysTracked": 13,
       "verifiedDiscount": {
         "referencePrice": 1379,
         "discountPct": 5
@@ -576,7 +584,7 @@
       "listPrice": 1379,
       "discountSource": "storico",
       "hardwareScore": 52,
-      "valueScore": 37,
+      "valueScore": 34,
       "badges": [
         "minimo storico"
       ],
@@ -636,7 +644,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -690,13 +698,17 @@
         {
           "d": "2026-12-25",
           "p": 1010
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1010
         }
       ],
       "lowestEver": 900,
       "highestEver": 1200,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 13,
+      "daysTracked": 14,
       "verifiedDiscount": {
         "referencePrice": 1023,
         "discountPct": 1
@@ -705,7 +717,7 @@
       "listPrice": 1023,
       "discountSource": "storico",
       "hardwareScore": 49,
-      "valueScore": 51,
+      "valueScore": 47,
       "badges": [],
       "highlights": [
         "Core Ultra 5",
@@ -777,7 +789,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -835,17 +847,21 @@
         {
           "d": "2026-12-25",
           "p": 1669
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1669
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 58,
-      "valueScore": 35,
+      "valueScore": 32,
       "badges": [],
       "highlights": [
         "Core Ultra 7",
@@ -853,6 +869,94 @@
         "16 GB",
         "512 GB SSD NVMe",
         "17\" WQXGA"
+      ]
+    },
+    {
+      "id": "ebce27b2c235d28f",
+      "modelKey": "da23f80e7a59433c",
+      "category": "laptop",
+      "title": "Notebook IdeaPad Slim 3 NB 15,3'' IPS3 15IPH11-Luna grey",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwd315c3f0/hi-res/262009048.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-nb-15-3---ips3-15iph11-luna-grey/262009048.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 619,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 5",
+          "model": null,
+          "tier": "Ultra 5",
+          "boostClock": 4.4,
+          "label": "Core Ultra 5"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "Intel Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 15.3,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+"
+        },
+        "os": "Windows 11",
+        "weightKg": 1.59,
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.4"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 89,
+      "seenAt": "2026-12-26T11:37:50.910Z",
+      "firstSeenAt": "2026-12-26T11:37:50.910Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-26",
+          "p": 619
+        }
+      ],
+      "lowestEver": 619,
+      "highestEver": 619,
+      "isLowestEver": false,
+      "isNew": true,
+      "daysTracked": 1,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 49,
+      "valueScore": 100,
+      "badges": [
+        "ottimo affare",
+        "novita"
+      ],
+      "highlights": [
+        "Core Ultra 5",
+        "Intel Graphics",
+        "16 GB",
+        "512 GB SSD",
+        "15,3\" Full HD+"
       ]
     },
     {
@@ -912,7 +1016,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -970,139 +1074,28 @@
         {
           "d": "2026-12-25",
           "p": 615
+        },
+        {
+          "d": "2026-12-26",
+          "p": 615
         }
       ],
       "lowestEver": 587,
       "highestEver": 615,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
-      "valueScore": 89,
-      "badges": [
-        "ottimo affare"
-      ],
+      "valueScore": 81,
+      "badges": [],
       "highlights": [
         "Ryzen 5",
         "Radeon 610M",
         "8 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
-      ]
-    },
-    {
-      "id": "43064aa135241d9f",
-      "modelKey": "e829fc3d42ed0b6a",
-      "category": "laptop",
-      "title": "Notebook IdeaPad Slim 5 NB 16'' IPS55 16IMH10-Luna grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwfb75bb3a/hi-res/262009046.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-5-nb-16---ips55-16imh10-luna-grey/262009046.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 899.99,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 5",
-          "model": null,
-          "tier": "Ultra 5",
-          "boostClock": 4.6,
-          "label": "Core Ultra 5"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Arc Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 16,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.2"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-13",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-17",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-20",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-21",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-22",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-24",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-25",
-          "p": 899.99
-        }
-      ],
-      "lowestEver": 899.99,
-      "highestEver": 899.99,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 8,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 49,
-      "valueScore": 64,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Core Ultra 5",
-        "Intel Arc Graphics",
-        "16 GB",
-        "512 GB SSD",
-        "16\" Full HD+"
       ]
     },
     {
@@ -1159,7 +1152,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1217,13 +1210,17 @@
         {
           "d": "2026-12-25",
           "p": 900
+        },
+        {
+          "d": "2026-12-26",
+          "p": 900
         }
       ],
       "lowestEver": 810,
       "highestEver": 900,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -1235,151 +1232,6 @@
         "8 GB",
         "512 GB SSD",
         "14\""
-      ]
-    },
-    {
-      "id": "d1d6a57769034db8",
-      "modelKey": "8c61df0455c47c2d",
-      "category": "laptop",
-      "title": "Notebook IDEAPAD SLIM 3 83UR0095IX INTEL CORE U7-Luna Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwb3c5db86/hi-res/262005243.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-83ur0095ix-intel-core-u7-luna-grey/262005243.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 903,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 7",
-          "model": null,
-          "tier": "Ultra 7",
-          "boostClock": 4.7,
-          "label": "Core Ultra 7"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 15.3,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "panel": "OLED",
-          "touch": true
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "bluetooth": "5.3"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-12",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-13",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-14",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-16",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-17",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-18",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-19",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-20",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-21",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-22",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-23",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-24",
-          "p": 899.99
-        },
-        {
-          "d": "2026-12-25",
-          "p": 903
-        }
-      ],
-      "lowestEver": 899.99,
-      "highestEver": 903,
-      "isLowestEver": false,
-      "isNew": false,
-      "daysTracked": 14,
-      "priceChange": {
-        "from": 899.99,
-        "to": 903,
-        "deltaPct": 0,
-        "since": "2026-12-24T12:22:05.273Z"
-      },
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 57,
-      "valueScore": 100,
-      "badges": [
-        "ottimo affare"
-      ],
-      "highlights": [
-        "Core Ultra 7",
-        "Intel Graphics",
-        "16 GB",
-        "512 GB SSD",
-        "15,3\" Full HD+"
       ]
     },
     {
@@ -1440,7 +1292,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1498,17 +1350,21 @@
         {
           "d": "2026-12-25",
           "p": 1000
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1000
         }
       ],
       "lowestEver": 950,
       "highestEver": 1007,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
-      "valueScore": 22,
+      "valueScore": 20,
       "badges": [],
       "highlights": [
         "Core i5",
@@ -1516,6 +1372,274 @@
         "8 GB",
         "512 GB SSD",
         "14\" Full HD+"
+      ]
+    },
+    {
+      "id": "d1d6a57769034db8",
+      "modelKey": "8c61df0455c47c2d",
+      "category": "laptop",
+      "title": "Notebook IDEAPAD SLIM 3 83UR0095IX INTEL CORE U7-Luna Grey",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwb3c5db86/hi-res/262005243.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-3-83ur0095ix-intel-core-u7-luna-grey/262005243.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1070,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 7",
+          "model": null,
+          "tier": "Ultra 7",
+          "boostClock": 4.7,
+          "label": "Core Ultra 7"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "Intel Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 15.3,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+",
+          "panel": "OLED",
+          "touch": true
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.3"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-26T11:37:50.910Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-12",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-13",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-14",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-16",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-17",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-18",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-19",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-20",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-21",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-22",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-23",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-24",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-25",
+          "p": 903
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1070
+        }
+      ],
+      "lowestEver": 899.99,
+      "highestEver": 1070,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 15,
+      "priceChange": {
+        "from": 903,
+        "to": 1070,
+        "deltaPct": 18,
+        "since": "2026-12-25T12:07:43.505Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 57,
+      "valueScore": 72,
+      "badges": [],
+      "highlights": [
+        "Core Ultra 7",
+        "Intel Graphics",
+        "16 GB",
+        "512 GB SSD",
+        "15,3\" Full HD+"
+      ]
+    },
+    {
+      "id": "43064aa135241d9f",
+      "modelKey": "e829fc3d42ed0b6a",
+      "category": "laptop",
+      "title": "Notebook IdeaPad Slim 5 NB 16'' IPS55 16IMH10-Luna grey",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dwfb75bb3a/hi-res/262009046.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ideapad-slim-5-nb-16---ips55-16imh10-luna-grey/262009046.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1200,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 5",
+          "model": null,
+          "tier": "Ultra 5",
+          "boostClock": 4.6,
+          "label": "Core Ultra 5"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "Intel Arc Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 16,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "bluetooth": "5.2"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-26T11:37:50.910Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-13",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-17",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-20",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-21",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-22",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-24",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-25",
+          "p": 899.99
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1200
+        }
+      ],
+      "lowestEver": 899.99,
+      "highestEver": 1200,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 9,
+      "priceChange": {
+        "from": 899.99,
+        "to": 1200,
+        "deltaPct": 33,
+        "since": "2026-12-25T12:07:43.505Z"
+      },
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "hardwareScore": 49,
+      "valueScore": 31,
+      "badges": [],
+      "highlights": [
+        "Core Ultra 5",
+        "Intel Arc Graphics",
+        "16 GB",
+        "512 GB SSD",
+        "16\" Full HD+"
       ]
     },
     {
@@ -1530,7 +1654,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1099.99,
+      "price": 1250,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1572,7 +1696,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
@@ -1622,20 +1746,28 @@
         {
           "d": "2026-12-25",
           "p": 1099.99
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1250
         }
       ],
       "lowestEver": 1099.99,
-      "highestEver": 1099.99,
-      "isLowestEver": true,
+      "highestEver": 1250,
+      "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 12,
+      "daysTracked": 13,
+      "priceChange": {
+        "from": 1099.99,
+        "to": 1250,
+        "deltaPct": 14,
+        "since": "2026-12-25T12:07:43.505Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
-      "valueScore": 47,
-      "badges": [
-        "minimo storico"
-      ],
+      "valueScore": 31,
+      "badges": [],
       "highlights": [
         "Core Ultra 5",
         "Intel Graphics",
@@ -1656,7 +1788,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1134,
+      "price": 1350,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1698,7 +1830,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1756,23 +1888,27 @@
         {
           "d": "2026-12-25",
           "p": 1134
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1350
         }
       ],
       "lowestEver": 999.99,
-      "highestEver": 1134,
+      "highestEver": 1350,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "priceChange": {
-        "from": 999.99,
-        "to": 1134,
-        "deltaPct": 13,
-        "since": "2026-12-24T12:22:05.273Z"
+        "from": 1134,
+        "to": 1350,
+        "deltaPct": 19,
+        "since": "2026-12-25T12:07:43.505Z"
       },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
-      "valueScore": 84,
+      "valueScore": 58,
       "badges": [],
       "highlights": [
         "Ryzen AI 7",
@@ -1794,7 +1930,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1999.99,
+      "price": 2100,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1840,23 +1976,33 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-21T12:54:10.117Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-21T12:54:10.117Z",
       "priceHistory": [
         {
           "d": "2026-12-21",
           "p": 1999.99
+        },
+        {
+          "d": "2026-12-26",
+          "p": 2100
         }
       ],
       "lowestEver": 1999.99,
-      "highestEver": 1999.99,
+      "highestEver": 2100,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 1,
+      "daysTracked": 2,
+      "priceChange": {
+        "from": 1999.99,
+        "to": 2100,
+        "deltaPct": 5,
+        "since": "2026-12-21T12:54:10.117Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 70,
-      "valueScore": 55,
+      "valueScore": 45,
       "badges": [],
       "highlights": [
         "Core i7",
@@ -1864,9 +2010,7 @@
         "16 GB",
         "1000 GB SSD",
         "15,6\" Full HD"
-      ],
-      "isStale": true,
-      "staleDays": 3
+      ]
     },
     {
       "id": "4f15391abde2daaa",
@@ -1880,7 +2024,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 2000,
+      "price": 1800,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -1915,7 +2059,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1973,23 +2117,27 @@
         {
           "d": "2026-12-25",
           "p": 2000
+        },
+        {
+          "d": "2026-12-26",
+          "p": 1800
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 2000,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "priceChange": {
-        "from": 1599.99,
-        "to": 2000,
-        "deltaPct": 25,
-        "since": "2026-12-24T12:22:05.273Z"
+        "from": 2000,
+        "to": 1800,
+        "deltaPct": -10,
+        "since": "2026-12-25T12:07:43.505Z"
       },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
-      "valueScore": 15,
+      "valueScore": 22,
       "badges": [],
       "highlights": [
         "Core Ultra 7",
@@ -2054,7 +2202,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-25T12:07:43.505Z",
+      "seenAt": "2026-12-26T11:37:50.910Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -2112,13 +2260,17 @@
         {
           "d": "2026-12-25",
           "p": 2324
+        },
+        {
+          "d": "2026-12-26",
+          "p": 2324
         }
       ],
       "lowestEver": 2199,
       "highestEver": 2324,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
