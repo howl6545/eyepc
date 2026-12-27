@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-26T11:37:50.910Z",
+  "generatedAt": "2026-12-27T11:44:34.705Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 17,
+    "total": 16,
     "byCategory": {
       "laptop": 13,
-      "desktop": 4
+      "desktop": 3
     },
     "byStore": {
-      "euronics": 17
+      "euronics": 16
     },
-    "discounted": 5,
-    "averageDiscount": 8,
-    "lowestEverCount": 4
+    "discounted": 4,
+    "averageDiscount": 9,
+    "lowestEverCount": 3
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3719 in sitemap, 213 candidati, 60 scaricati (41 fissi disponibili)"
+        "3745 in sitemap, 212 candidati, 60 scaricati (41 fissi disponibili)"
       ]
     },
     {
@@ -89,7 +89,7 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -151,13 +151,17 @@
         {
           "d": "2026-12-26",
           "p": 649
+        },
+        {
+          "d": "2026-12-27",
+          "p": 649
         }
       ],
       "lowestEver": 649,
       "highestEver": 779,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 15,
+      "daysTracked": 16,
       "verifiedDiscount": {
         "referencePrice": 779,
         "discountPct": 17
@@ -323,141 +327,7 @@
         "All-in-One"
       ],
       "isStale": true,
-      "staleDays": 1
-    },
-    {
-      "id": "9912c4949b1c7b59",
-      "modelKey": "71a7a2bae9797fa6",
-      "category": "desktop",
-      "title": "Desktop 17L Intel Core Ultra 7 LOQ TOWER 17IAX10-nero",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw3da0f28c/hi-res/262001985.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/pc-gaming/lenovo---desktop-17l-intel-core-ultra-7-loq-tower-17iax10-nero/262001985.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1699,
-      "currency": "EUR",
-      "availability": "esaurito",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 7",
-          "model": null,
-          "tier": "Ultra 7",
-          "boostClock": 5.2,
-          "label": "Core Ultra 7"
-        },
-        "gpu": {
-          "brand": "NVIDIA",
-          "series": "GeForce RTX",
-          "model": "GeForce RTX 5060 TI",
-          "type": "dedicata",
-          "generation": "RTX 5000"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 1000
-          }
-        ],
-        "os": "Windows 11",
-        "chassis": {
-          "formFactor": "Tower"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 67,
-      "seenAt": "2026-12-22T12:37:26.016Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 1749
-        },
-        {
-          "d": "2026-12-12",
-          "p": 1749
-        },
-        {
-          "d": "2026-12-13",
-          "p": 1749
-        },
-        {
-          "d": "2026-12-14",
-          "p": 1749
-        },
-        {
-          "d": "2026-12-16",
-          "p": 1699
-        },
-        {
-          "d": "2026-12-17",
-          "p": 1699
-        },
-        {
-          "d": "2026-12-18",
-          "p": 1699
-        },
-        {
-          "d": "2026-12-19",
-          "p": 1799
-        },
-        {
-          "d": "2026-12-20",
-          "p": 1799
-        },
-        {
-          "d": "2026-12-21",
-          "p": 1799
-        },
-        {
-          "d": "2026-12-22",
-          "p": 1699
-        }
-      ],
-      "lowestEver": 1699,
-      "highestEver": 1799,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 11,
-      "priceChange": {
-        "from": 1799,
-        "to": 1699,
-        "deltaPct": -6,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
-      "verifiedDiscount": {
-        "referencePrice": 1799,
-        "discountPct": 6
-      },
-      "discountPct": 6,
-      "listPrice": 1799,
-      "discountSource": "storico",
-      "hardwareScore": 76,
-      "valueScore": 100,
-      "badges": [
-        "minimo storico",
-        "ottimo affare",
-        "esaurito"
-      ],
-      "highlights": [
-        "Core Ultra 7",
-        "GeForce RTX 5060 TI",
-        "16 GB",
-        "1000 GB SSD",
-        "Tower"
-      ],
-      "isStale": true,
-      "staleDays": 3
+      "staleDays": 2
     },
     {
       "id": "1e62a3509f5f6b00",
@@ -515,7 +385,7 @@
         }
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -569,13 +439,17 @@
         {
           "d": "2026-12-26",
           "p": 1311
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1311
         }
       ],
       "lowestEver": 1311,
       "highestEver": 1379,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 13,
+      "daysTracked": 14,
       "verifiedDiscount": {
         "referencePrice": 1379,
         "discountPct": 5
@@ -644,7 +518,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -702,13 +576,17 @@
         {
           "d": "2026-12-26",
           "p": 1010
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1010
         }
       ],
       "lowestEver": 900,
       "highestEver": 1200,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "verifiedDiscount": {
         "referencePrice": 1023,
         "discountPct": 1
@@ -789,7 +667,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -851,13 +729,17 @@
         {
           "d": "2026-12-26",
           "p": 1669
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1669
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 58,
@@ -941,15 +823,14 @@
       "lowestEver": 619,
       "highestEver": 619,
       "isLowestEver": false,
-      "isNew": true,
+      "isNew": false,
       "daysTracked": 1,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
       "valueScore": 100,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Core Ultra 5",
@@ -957,7 +838,9 @@
         "16 GB",
         "512 GB SSD",
         "15,3\" Full HD+"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "cd5145659365b956",
@@ -1016,7 +899,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1078,13 +961,17 @@
         {
           "d": "2026-12-26",
           "p": 615
+        },
+        {
+          "d": "2026-12-27",
+          "p": 615
         }
       ],
       "lowestEver": 587,
       "highestEver": 615,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
@@ -1152,7 +1039,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1214,13 +1101,17 @@
         {
           "d": "2026-12-26",
           "p": 900
+        },
+        {
+          "d": "2026-12-27",
+          "p": 900
         }
       ],
       "lowestEver": 810,
       "highestEver": 900,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -1292,7 +1183,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1354,13 +1245,17 @@
         {
           "d": "2026-12-26",
           "p": 1000
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1000
         }
       ],
       "lowestEver": 950,
       "highestEver": 1007,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
@@ -1433,7 +1328,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1495,19 +1390,17 @@
         {
           "d": "2026-12-26",
           "p": 1070
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1070
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 1070,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
-      "priceChange": {
-        "from": 903,
-        "to": 1070,
-        "deltaPct": 18,
-        "since": "2026-12-25T12:07:43.505Z"
-      },
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -1578,7 +1471,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1616,19 +1509,17 @@
         {
           "d": "2026-12-26",
           "p": 1200
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1200
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 1200,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 9,
-      "priceChange": {
-        "from": 899.99,
-        "to": 1200,
-        "deltaPct": 33,
-        "since": "2026-12-25T12:07:43.505Z"
-      },
+      "daysTracked": 10,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
@@ -1696,7 +1587,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
@@ -1750,19 +1641,17 @@
         {
           "d": "2026-12-26",
           "p": 1250
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1250
         }
       ],
       "lowestEver": 1099.99,
       "highestEver": 1250,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 13,
-      "priceChange": {
-        "from": 1099.99,
-        "to": 1250,
-        "deltaPct": 14,
-        "since": "2026-12-25T12:07:43.505Z"
-      },
+      "daysTracked": 14,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
@@ -1830,7 +1719,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1892,19 +1781,17 @@
         {
           "d": "2026-12-26",
           "p": 1350
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1350
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 1350,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
-      "priceChange": {
-        "from": 1134,
-        "to": 1350,
-        "deltaPct": 19,
-        "since": "2026-12-25T12:07:43.505Z"
-      },
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -1976,7 +1863,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-21T12:54:10.117Z",
       "priceHistory": [
         {
@@ -1986,19 +1873,17 @@
         {
           "d": "2026-12-26",
           "p": 2100
+        },
+        {
+          "d": "2026-12-27",
+          "p": 2100
         }
       ],
       "lowestEver": 1999.99,
       "highestEver": 2100,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 2,
-      "priceChange": {
-        "from": 1999.99,
-        "to": 2100,
-        "deltaPct": 5,
-        "since": "2026-12-21T12:54:10.117Z"
-      },
+      "daysTracked": 3,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 70,
@@ -2059,7 +1944,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -2121,19 +2006,17 @@
         {
           "d": "2026-12-26",
           "p": 1800
+        },
+        {
+          "d": "2026-12-27",
+          "p": 1800
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 2000,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
-      "priceChange": {
-        "from": 2000,
-        "to": 1800,
-        "deltaPct": -10,
-        "since": "2026-12-25T12:07:43.505Z"
-      },
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -2202,7 +2085,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-26T11:37:50.910Z",
+      "seenAt": "2026-12-27T11:44:34.705Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -2264,13 +2147,17 @@
         {
           "d": "2026-12-26",
           "p": 2324
+        },
+        {
+          "d": "2026-12-27",
+          "p": 2324
         }
       ],
       "lowestEver": 2199,
       "highestEver": 2324,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
+      "daysTracked": 16,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
