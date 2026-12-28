@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-27T11:44:34.705Z",
+  "generatedAt": "2026-12-28T14:08:59.448Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
-    "total": 16,
+    "total": 15,
     "byCategory": {
       "laptop": 13,
-      "desktop": 3
+      "desktop": 2
     },
     "byStore": {
-      "euronics": 16
+      "euronics": 15
     },
-    "discounted": 4,
-    "averageDiscount": 9,
-    "lowestEverCount": 3
+    "discounted": 2,
+    "averageDiscount": 3,
+    "lowestEverCount": 2
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3745 in sitemap, 212 candidati, 60 scaricati (41 fissi disponibili)"
+        "3775 in sitemap, 211 candidati, 60 scaricati (40 fissi disponibili)"
       ]
     },
     {
@@ -46,289 +46,6 @@
     }
   ],
   "offers": [
-    {
-      "id": "dd355f64aaf8de93",
-      "modelKey": "cd712d90279f56a9",
-      "category": "desktop",
-      "title": "Desktop ALL IN ONE 24-CR0071NL-Shell White",
-      "brand": "HP",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8940877f/hi-res/252005725.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/hp---desktop-all-in-one-24-cr0071nl-shell-white/252005725.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 649,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 5",
-          "model": null,
-          "tier": "ryzen 5",
-          "label": "Ryzen 5"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "os": "Windows 11",
-        "chassis": {
-          "formFactor": "All-in-One"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 56,
-      "seenAt": "2026-12-27T11:44:34.705Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 779
-        },
-        {
-          "d": "2026-12-12",
-          "p": 779
-        },
-        {
-          "d": "2026-12-13",
-          "p": 779
-        },
-        {
-          "d": "2026-12-14",
-          "p": 779
-        },
-        {
-          "d": "2026-12-16",
-          "p": 649
-        },
-        {
-          "d": "2026-12-17",
-          "p": 649
-        },
-        {
-          "d": "2026-12-18",
-          "p": 649
-        },
-        {
-          "d": "2026-12-19",
-          "p": 649
-        },
-        {
-          "d": "2026-12-20",
-          "p": 649
-        },
-        {
-          "d": "2026-12-21",
-          "p": 649
-        },
-        {
-          "d": "2026-12-22",
-          "p": 649
-        },
-        {
-          "d": "2026-12-23",
-          "p": 649
-        },
-        {
-          "d": "2026-12-24",
-          "p": 649
-        },
-        {
-          "d": "2026-12-25",
-          "p": 649
-        },
-        {
-          "d": "2026-12-26",
-          "p": 649
-        },
-        {
-          "d": "2026-12-27",
-          "p": 649
-        }
-      ],
-      "lowestEver": 649,
-      "highestEver": 779,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 16,
-      "verifiedDiscount": {
-        "referencePrice": 779,
-        "discountPct": 17
-      },
-      "discountPct": 17,
-      "listPrice": 779,
-      "discountSource": "storico",
-      "variants": [
-        {
-          "title": "PC Desktop OMNIDESK M02-0044NL-Gray Wood",
-          "price": 700,
-          "url": "https://www.euronics.it/informatica/pc-desktop/desktop/hp---pc-desktop-omnidesk-m02-0044nl-gray-wood/262002692.html"
-        }
-      ],
-      "hardwareScore": 47,
-      "valueScore": 100,
-      "badges": [
-        "minimo storico",
-        "ottimo affare"
-      ],
-      "highlights": [
-        "Ryzen 5",
-        "8 GB",
-        "512 GB SSD",
-        "All-in-One"
-      ]
-    },
-    {
-      "id": "20308dfa488e692a",
-      "modelKey": "3723455196d58dd3",
-      "category": "desktop",
-      "title": "PC Desktop AIO A105 F0JS0021IX-Cloud Grey",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw7df194a5/hi-res/262005255.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/lenovo---pc-desktop-aio-a105-f0js0021ix-cloud-grey/262005255.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 699,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "AMD",
-          "family": "Ryzen 5",
-          "model": null,
-          "tier": "ryzen 5",
-          "boostClock": 4.3,
-          "label": "Ryzen 5"
-        },
-        "gpu": {
-          "brand": "NVIDIA",
-          "series": "Professional",
-          "model": "NVIDIA RTX A105",
-          "type": "dedicata"
-        },
-        "ram": {
-          "size": 8
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 23.8,
-          "width": 1920,
-          "height": 1080,
-          "resolution": "1920x1080",
-          "resolutionLabel": "Full HD"
-        },
-        "os": "Windows 11",
-        "chassis": {
-          "formFactor": "All-in-One"
-        },
-        "ports": [
-          "HDMI"
-        ]
-      },
-      "specsCompleteness": 67,
-      "seenAt": "2026-12-24T12:22:05.273Z",
-      "firstSeenAt": "2026-12-11T21:54:34.842Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-11",
-          "p": 800
-        },
-        {
-          "d": "2026-12-12",
-          "p": 800
-        },
-        {
-          "d": "2026-12-13",
-          "p": 800
-        },
-        {
-          "d": "2026-12-14",
-          "p": 800
-        },
-        {
-          "d": "2026-12-16",
-          "p": 699
-        },
-        {
-          "d": "2026-12-17",
-          "p": 699
-        },
-        {
-          "d": "2026-12-18",
-          "p": 699
-        },
-        {
-          "d": "2026-12-19",
-          "p": 800
-        },
-        {
-          "d": "2026-12-20",
-          "p": 800
-        },
-        {
-          "d": "2026-12-21",
-          "p": 800
-        },
-        {
-          "d": "2026-12-22",
-          "p": 699
-        },
-        {
-          "d": "2026-12-23",
-          "p": 699
-        },
-        {
-          "d": "2026-12-24",
-          "p": 699
-        }
-      ],
-      "lowestEver": 699,
-      "highestEver": 800,
-      "isLowestEver": true,
-      "isNew": false,
-      "daysTracked": 13,
-      "verifiedDiscount": {
-        "referencePrice": 800,
-        "discountPct": 13
-      },
-      "discountPct": 13,
-      "listPrice": 800,
-      "discountSource": "storico",
-      "hardwareScore": 47,
-      "valueScore": 73,
-      "badges": [
-        "minimo storico"
-      ],
-      "highlights": [
-        "Ryzen 5",
-        "NVIDIA RTX A105",
-        "8 GB",
-        "512 GB SSD",
-        "All-in-One"
-      ],
-      "isStale": true,
-      "staleDays": 2
-    },
     {
       "id": "1e62a3509f5f6b00",
       "modelKey": "30a3316c405d76d9",
@@ -385,7 +102,7 @@
         }
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -443,13 +160,17 @@
         {
           "d": "2026-12-27",
           "p": 1311
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1311
         }
       ],
       "lowestEver": 1311,
       "highestEver": 1379,
       "isLowestEver": true,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "verifiedDiscount": {
         "referencePrice": 1379,
         "discountPct": 5
@@ -518,7 +239,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -580,13 +301,17 @@
         {
           "d": "2026-12-27",
           "p": 1010
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1010
         }
       ],
       "lowestEver": 900,
       "highestEver": 1200,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 15,
+      "daysTracked": 16,
       "verifiedDiscount": {
         "referencePrice": 1023,
         "discountPct": 1
@@ -667,7 +392,7 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -733,13 +458,17 @@
         {
           "d": "2026-12-27",
           "p": 1669
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1669
         }
       ],
       "lowestEver": 1499,
       "highestEver": 1669,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 58,
@@ -840,7 +569,7 @@
         "15,3\" Full HD+"
       ],
       "isStale": true,
-      "staleDays": 1
+      "staleDays": 2
     },
     {
       "id": "cd5145659365b956",
@@ -899,7 +628,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -965,13 +694,17 @@
         {
           "d": "2026-12-27",
           "p": 615
+        },
+        {
+          "d": "2026-12-28",
+          "p": 615
         }
       ],
       "lowestEver": 587,
       "highestEver": 615,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
@@ -1039,7 +772,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1105,13 +838,17 @@
         {
           "d": "2026-12-27",
           "p": 900
+        },
+        {
+          "d": "2026-12-28",
+          "p": 900
         }
       ],
       "lowestEver": 810,
       "highestEver": 900,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
@@ -1183,7 +920,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1249,13 +986,17 @@
         {
           "d": "2026-12-27",
           "p": 1000
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1000
         }
       ],
       "lowestEver": 950,
       "highestEver": 1007,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
@@ -1328,7 +1069,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1394,13 +1135,17 @@
         {
           "d": "2026-12-27",
           "p": 1070
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1070
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 1070,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -1471,7 +1216,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1513,13 +1258,17 @@
         {
           "d": "2026-12-27",
           "p": 1200
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1200
         }
       ],
       "lowestEver": 899.99,
       "highestEver": 1200,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 10,
+      "daysTracked": 11,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
@@ -1587,7 +1336,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-12T20:40:29.782Z",
       "priceHistory": [
         {
@@ -1645,13 +1394,17 @@
         {
           "d": "2026-12-27",
           "p": 1250
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1250
         }
       ],
       "lowestEver": 1099.99,
       "highestEver": 1250,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 14,
+      "daysTracked": 15,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
@@ -1719,7 +1472,7 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -1785,13 +1538,17 @@
         {
           "d": "2026-12-27",
           "p": 1350
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1350
         }
       ],
       "lowestEver": 999.99,
       "highestEver": 1350,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
@@ -1895,7 +1652,9 @@
         "16 GB",
         "1000 GB SSD",
         "15,6\" Full HD"
-      ]
+      ],
+      "isStale": true,
+      "staleDays": 1
     },
     {
       "id": "4f15391abde2daaa",
@@ -1944,7 +1703,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -2010,13 +1769,17 @@
         {
           "d": "2026-12-27",
           "p": 1800
+        },
+        {
+          "d": "2026-12-28",
+          "p": 1800
         }
       ],
       "lowestEver": 1599.99,
       "highestEver": 2000,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
@@ -2085,7 +1848,7 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-27T11:44:34.705Z",
+      "seenAt": "2026-12-28T14:08:59.448Z",
       "firstSeenAt": "2026-12-11T21:54:34.842Z",
       "priceHistory": [
         {
@@ -2151,13 +1914,17 @@
         {
           "d": "2026-12-27",
           "p": 2324
+        },
+        {
+          "d": "2026-12-28",
+          "p": 2324
         }
       ],
       "lowestEver": 2199,
       "highestEver": 2324,
       "isLowestEver": false,
       "isNew": false,
-      "daysTracked": 16,
+      "daysTracked": 17,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
@@ -2169,6 +1936,148 @@
         "16 GB",
         "1 TB SSD + 1000 GB SSD",
         "Tower"
+      ]
+    },
+    {
+      "id": "dd355f64aaf8de93",
+      "modelKey": "cd712d90279f56a9",
+      "category": "desktop",
+      "title": "Desktop ALL IN ONE 24-CR0071NL-Shell White",
+      "brand": "HP",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw8940877f/hi-res/252005725.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/pc-desktop/all-in-one/hp---desktop-all-in-one-24-cr0071nl-shell-white/252005725.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 649,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "AMD",
+          "family": "Ryzen 5",
+          "model": null,
+          "tier": "ryzen 5",
+          "label": "Ryzen 5"
+        },
+        "ram": {
+          "size": 8
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "os": "Windows 11",
+        "chassis": {
+          "formFactor": "All-in-One"
+        },
+        "ports": [
+          "HDMI"
+        ]
+      },
+      "specsCompleteness": 56,
+      "seenAt": "2026-12-28T14:08:59.448Z",
+      "firstSeenAt": "2026-12-11T21:54:34.842Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-11",
+          "p": 779
+        },
+        {
+          "d": "2026-12-12",
+          "p": 779
+        },
+        {
+          "d": "2026-12-13",
+          "p": 779
+        },
+        {
+          "d": "2026-12-14",
+          "p": 779
+        },
+        {
+          "d": "2026-12-16",
+          "p": 649
+        },
+        {
+          "d": "2026-12-17",
+          "p": 649
+        },
+        {
+          "d": "2026-12-18",
+          "p": 649
+        },
+        {
+          "d": "2026-12-19",
+          "p": 649
+        },
+        {
+          "d": "2026-12-20",
+          "p": 649
+        },
+        {
+          "d": "2026-12-21",
+          "p": 649
+        },
+        {
+          "d": "2026-12-22",
+          "p": 649
+        },
+        {
+          "d": "2026-12-23",
+          "p": 649
+        },
+        {
+          "d": "2026-12-24",
+          "p": 649
+        },
+        {
+          "d": "2026-12-25",
+          "p": 649
+        },
+        {
+          "d": "2026-12-26",
+          "p": 649
+        },
+        {
+          "d": "2026-12-27",
+          "p": 649
+        },
+        {
+          "d": "2026-12-28",
+          "p": 649
+        }
+      ],
+      "lowestEver": 649,
+      "highestEver": 779,
+      "isLowestEver": true,
+      "isNew": false,
+      "daysTracked": 17,
+      "discountPct": 0,
+      "discountSource": "nessuno",
+      "variants": [
+        {
+          "title": "PC Desktop OMNIDESK M02-0044NL-Gray Wood",
+          "price": 700,
+          "url": "https://www.euronics.it/informatica/pc-desktop/desktop/hp---pc-desktop-omnidesk-m02-0044nl-gray-wood/262002692.html"
+        }
+      ],
+      "hardwareScore": 47,
+      "valueScore": 100,
+      "badges": [
+        "minimo storico",
+        "ottimo affare"
+      ],
+      "highlights": [
+        "Ryzen 5",
+        "8 GB",
+        "512 GB SSD",
+        "All-in-One"
       ]
     }
   ]
