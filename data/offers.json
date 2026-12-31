@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:45:56.021Z",
+  "generatedAt": "2026-12-31T13:00:30.699Z",
   "dataQuality": "reale",
   "disclaimer": "Prezzi rilevati automaticamente: verifica sempre sul sito del venditore prima di acquistare.",
   "stats": {
@@ -11,8 +11,8 @@
     "byStore": {
       "euronics": 13
     },
-    "discounted": 0,
-    "averageDiscount": 0,
+    "discounted": 1,
+    "averageDiscount": 5,
     "lowestEverCount": 0
   },
   "sources": [
@@ -34,7 +34,7 @@
       "store": "euronics",
       "count": 60,
       "notes": [
-        "3486 in sitemap, 212 candidati, 60 scaricati (41 fissi disponibili)"
+        "3665 in sitemap, 214 candidati, 60 scaricati (42 fissi disponibili)"
       ]
     },
     {
@@ -46,6 +46,103 @@
     }
   ],
   "offers": [
+    {
+      "id": "1e62a3509f5f6b00",
+      "modelKey": "30a3316c405d76d9",
+      "category": "laptop",
+      "title": "Notebook YGS7 14IPH11 AURA EDITION-LUNA GREY",
+      "brand": "Lenovo",
+      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw98750209/hi-res/262009044.jpg?sw=1000&q=90&strip=false",
+      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ygs7-14iph11-aura-edition-luna-grey/262009044.html",
+      "store": {
+        "id": "euronics",
+        "name": "Euronics"
+      },
+      "price": 1251,
+      "currency": "EUR",
+      "availability": "disponibile",
+      "rating": null,
+      "reviewCount": null,
+      "specs": {
+        "cpu": {
+          "brand": "Intel",
+          "family": "Core Ultra 5",
+          "model": null,
+          "tier": "Ultra 5",
+          "boostClock": 4.4,
+          "label": "Core Ultra 5"
+        },
+        "gpu": {
+          "brand": "Intel",
+          "series": "Integrata",
+          "model": "Intel Graphics",
+          "type": "integrata"
+        },
+        "ram": {
+          "size": 16
+        },
+        "storage": [
+          {
+            "type": "SSD",
+            "sizeGb": 512
+          }
+        ],
+        "display": {
+          "sizeInch": 14,
+          "width": 1920,
+          "height": 1200,
+          "resolution": "1920x1200",
+          "resolutionLabel": "Full HD+",
+          "panel": "OLED"
+        },
+        "os": "Windows 11",
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.4"
+        }
+      },
+      "specsCompleteness": 78,
+      "seenAt": "2026-12-31T13:00:30.699Z",
+      "firstSeenAt": "2026-12-30T12:45:56.021Z",
+      "priceHistory": [
+        {
+          "d": "2026-12-30",
+          "p": 1311
+        },
+        {
+          "d": "2026-12-31",
+          "p": 1251
+        }
+      ],
+      "lowestEver": 1251,
+      "highestEver": 1311,
+      "isLowestEver": false,
+      "isNew": false,
+      "daysTracked": 2,
+      "priceChange": {
+        "from": 1311,
+        "to": 1251,
+        "deltaPct": -5,
+        "since": "2026-12-30T12:45:56.021Z"
+      },
+      "verifiedDiscount": {
+        "referencePrice": 1311,
+        "discountPct": 5
+      },
+      "discountPct": 5,
+      "listPrice": 1311,
+      "discountSource": "storico",
+      "hardwareScore": 52,
+      "valueScore": 47,
+      "badges": [],
+      "highlights": [
+        "Core Ultra 5",
+        "Intel Graphics",
+        "16 GB",
+        "512 GB SSD",
+        "14\" Full HD+"
+      ]
+    },
     {
       "id": "f56d866de57450b7",
       "modelKey": "8ad3fb0a2cd0e558",
@@ -109,26 +206,28 @@
         ]
       },
       "specsCompleteness": 100,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 1669
+        },
+        {
+          "d": "2026-12-31",
           "p": 1669
         }
       ],
       "lowestEver": 1669,
       "highestEver": 1669,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 58,
       "valueScore": 39,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core Ultra 7",
         "Intel Arc Graphics",
@@ -194,26 +293,29 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 615
+        },
+        {
+          "d": "2026-12-31",
           "p": 615
         }
       ],
       "lowestEver": 615,
       "highestEver": 615,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 45,
       "valueScore": 100,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Ryzen 5",
@@ -277,26 +379,28 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 900
+        },
+        {
+          "d": "2026-12-31",
           "p": 900
         }
       ],
       "lowestEver": 900,
       "highestEver": 900,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 35,
       "valueScore": 0,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core i3",
         "UHD Graphics",
@@ -317,7 +421,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 985,
+      "price": 1000,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -363,26 +467,34 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
           "p": 985
+        },
+        {
+          "d": "2026-12-31",
+          "p": 1000
         }
       ],
       "lowestEver": 985,
-      "highestEver": 985,
+      "highestEver": 1000,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
+      "priceChange": {
+        "from": 985,
+        "to": 1000,
+        "deltaPct": 2,
+        "since": "2026-12-30T12:45:56.021Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 42,
-      "valueScore": 26,
-      "badges": [
-        "novita"
-      ],
+      "valueScore": 25,
+      "badges": [],
       "highlights": [
         "Core i5",
         "UHD Graphics",
@@ -450,26 +562,29 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 1070
+        },
+        {
+          "d": "2026-12-31",
           "p": 1070
         }
       ],
       "lowestEver": 1070,
       "highestEver": 1070,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
       "valueScore": 89,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Core Ultra 7",
@@ -491,7 +606,7 @@
         "id": "euronics",
         "name": "Euronics"
       },
-      "price": 1119,
+      "price": 1139,
       "currency": "EUR",
       "availability": "disponibile",
       "rating": null,
@@ -536,26 +651,34 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
           "p": 1119
+        },
+        {
+          "d": "2026-12-31",
+          "p": 1139
         }
       ],
       "lowestEver": 1119,
-      "highestEver": 1119,
+      "highestEver": 1139,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
+      "priceChange": {
+        "from": 1119,
+        "to": 1139,
+        "deltaPct": 2,
+        "since": "2026-12-30T12:45:56.021Z"
+      },
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
-      "valueScore": 46,
-      "badges": [
-        "novita"
-      ],
+      "valueScore": 44,
+      "badges": [],
       "highlights": [
         "Core Ultra 5",
         "Intel Arc Graphics",
@@ -618,116 +741,34 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 1250
+        },
+        {
+          "d": "2026-12-31",
           "p": 1250
         }
       ],
       "lowestEver": 1250,
       "highestEver": 1250,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 50,
       "valueScore": 38,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core Ultra 5",
         "Intel Graphics",
         "16 GB",
         "1000 GB SSD",
         "14\""
-      ]
-    },
-    {
-      "id": "1e62a3509f5f6b00",
-      "modelKey": "30a3316c405d76d9",
-      "category": "laptop",
-      "title": "Notebook YGS7 14IPH11 AURA EDITION-LUNA GREY",
-      "brand": "Lenovo",
-      "image": "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw98750209/hi-res/262009044.jpg?sw=1000&q=90&strip=false",
-      "url": "https://www.euronics.it/informatica/computer-portatili/notebook/lenovo---notebook-ygs7-14iph11-aura-edition-luna-grey/262009044.html",
-      "store": {
-        "id": "euronics",
-        "name": "Euronics"
-      },
-      "price": 1311,
-      "currency": "EUR",
-      "availability": "disponibile",
-      "rating": null,
-      "reviewCount": null,
-      "specs": {
-        "cpu": {
-          "brand": "Intel",
-          "family": "Core Ultra 5",
-          "model": null,
-          "tier": "Ultra 5",
-          "boostClock": 4.4,
-          "label": "Core Ultra 5"
-        },
-        "gpu": {
-          "brand": "Intel",
-          "series": "Integrata",
-          "model": "Intel Graphics",
-          "type": "integrata"
-        },
-        "ram": {
-          "size": 16
-        },
-        "storage": [
-          {
-            "type": "SSD",
-            "sizeGb": 512
-          }
-        ],
-        "display": {
-          "sizeInch": 14,
-          "width": 1920,
-          "height": 1200,
-          "resolution": "1920x1200",
-          "resolutionLabel": "Full HD+",
-          "panel": "OLED"
-        },
-        "os": "Windows 11",
-        "connectivity": {
-          "wifi": "Wi-Fi 6E",
-          "bluetooth": "5.4"
-        }
-      },
-      "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
-      "firstSeenAt": "2026-12-30T12:45:56.021Z",
-      "priceHistory": [
-        {
-          "d": "2026-12-30",
-          "p": 1311
-        }
-      ],
-      "lowestEver": 1311,
-      "highestEver": 1311,
-      "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
-      "discountPct": 0,
-      "discountSource": "nessuno",
-      "hardwareScore": 52,
-      "valueScore": 42,
-      "badges": [
-        "novita"
-      ],
-      "highlights": [
-        "Core Ultra 5",
-        "Intel Graphics",
-        "16 GB",
-        "512 GB SSD",
-        "14\" Full HD+"
       ]
     },
     {
@@ -784,26 +825,28 @@
         ]
       },
       "specsCompleteness": 78,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 1350
+        },
+        {
+          "d": "2026-12-31",
           "p": 1350
         }
       ],
       "lowestEver": 1350,
       "highestEver": 1350,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 60,
       "valueScore": 72,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Ryzen AI 7",
         "Radeon 840M",
@@ -860,26 +903,28 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 1010
+        },
+        {
+          "d": "2026-12-31",
           "p": 1010
         }
       ],
       "lowestEver": 1010,
       "highestEver": 1010,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 49,
       "valueScore": 58,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core Ultra 5",
         "16 GB",
@@ -934,26 +979,28 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 1894
+        },
+        {
+          "d": "2026-12-31",
           "p": 1894
         }
       ],
       "lowestEver": 1894,
       "highestEver": 1894,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 57,
       "valueScore": 22,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core Ultra 7",
         "16 GB",
@@ -1017,26 +1064,28 @@
         ]
       },
       "specsCompleteness": 67,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 2324
+        },
+        {
+          "d": "2026-12-31",
           "p": 2324
         }
       ],
       "lowestEver": 2324,
       "highestEver": 2324,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "hardwareScore": 77,
       "valueScore": 0,
-      "badges": [
-        "novita"
-      ],
+      "badges": [],
       "highlights": [
         "Core Ultra 7",
         "GeForce RTX 5060 TI",
@@ -1088,19 +1137,23 @@
         ]
       },
       "specsCompleteness": 56,
-      "seenAt": "2026-12-30T12:45:56.021Z",
+      "seenAt": "2026-12-31T13:00:30.699Z",
       "firstSeenAt": "2026-12-30T12:45:56.021Z",
       "priceHistory": [
         {
           "d": "2026-12-30",
+          "p": 649
+        },
+        {
+          "d": "2026-12-31",
           "p": 649
         }
       ],
       "lowestEver": 649,
       "highestEver": 649,
       "isLowestEver": false,
-      "isNew": true,
-      "daysTracked": 1,
+      "isNew": false,
+      "daysTracked": 2,
       "discountPct": 0,
       "discountSource": "nessuno",
       "variants": [
@@ -1113,8 +1166,7 @@
       "hardwareScore": 47,
       "valueScore": 100,
       "badges": [
-        "ottimo affare",
-        "novita"
+        "ottimo affare"
       ],
       "highlights": [
         "Ryzen 5",
